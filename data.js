@@ -43,7 +43,7 @@ window.BRONCO_DATA = {
       tag: "Returning Broncos",
       title: "Josh Jansen & Ryan Black",
       stat: "Back on the Hardwood",
-      body: "Josh Jansen (spelled “Jenson” in Robin Hook’s script) and Ryan Black returned ready to stretch defenses and contribute key minutes throughout the MAC grind."
+      body: "Josh Jansen and Ryan Black returned ready to stretch defenses and contribute key minutes throughout the MAC grind."
     },
     tractor: {
       tag: "Nov 15, 1997 • Crisler Arena",
@@ -179,7 +179,7 @@ window.BRONCO_DATA = {
         ],
         [
           { text: "Blondes " },
-          { text: "Jenson and Black were back from the beach", loreId: "beach_blondes" },
+          { text: "Jansen and Black were back from the beach", loreId: "beach_blondes" },
           { text: "." }
         ],
         [
@@ -564,7 +564,7 @@ window.BRONCO_DATA = {
     {
       name: "Josh Jansen & Ryan Black",
       role: "Returning Contributors",
-      quote: "“Blondes Jenson and Black were back from the beach.”",
+      quote: "“Blondes Jansen and Black were back from the beach.”",
       note: "Returned ready to contribute shooting, hustle, and camaraderie to one of the tightest locker rooms in WMU history."
     },
     {
