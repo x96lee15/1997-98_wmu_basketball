@@ -1,0 +1,589 @@
+// Salute to Bronco Basketball — Complete Poem, Historical Lore & 1997–98 Roster Data
+// Poem by Robin Hook, March 18, 1998 (preserved verbatim)
+
+window.BRONCO_DATA = {
+  title: "Salute to Bronco Basketball",
+  author: "Robin Hook",
+  date: "March 18, 1998",
+  season: "1997–98 Western Michigan Broncos",
+  record: {
+    overall: "21–8",
+    mac: "14–4",
+    title: "MAC West Co-Champs",
+    seed: "#11 Seed • NCAA Round of 32"
+  },
+
+  // Lore entries keyed by id, linked inline inside the poem verses
+  lore: {
+    midnight: {
+      tag: "October 1997 • Kalamazoo, MI",
+      title: "Midnight Madness at University Arena",
+      stat: "Tip-Off Night",
+      body: "The 1997–98 campaign launched under the University Arena rafters with Midnight Madness—an electric first glimpse of a veteran core and fearless newcomers who would redefine Western Michigan basketball."
+    },
+    core_four: {
+      tag: "The Veteran Core",
+      title: "Saddi, Aaron, Jason & Shaun Jackson",
+      stat: "Heart of the Roster",
+      body: "Senior forward Saddi Washington, rugged screen-setter Aaron Toothman, floor general Jason Kimbrough, and gritty forward Shaun Jackson formed the battle-tested backbone of Coach Bob Donewald’s squad."
+    },
+    newcomers: {
+      tag: "Fresh Firepower",
+      title: "Isaac Bullock & Carlos “Lo” Horton",
+      stat: "New Arrivals",
+      body: "Forward/center Isaac Bullock arrived with length and energy in the paint alongside freshman Carlos “Lo” Horton—giving the Broncos depth and spark off the bench."
+    },
+    vantimmeren_johnson: {
+      tag: "Grit & Silk",
+      title: "Brad VanTimmeren & Rashod Johnson",
+      stat: "Physicality + Range",
+      body: "Brad VanTimmeren brought relentless interior toughness and sharp elbows on the glass, while sharpshooter Rashod Johnson carried an effortless, radiant scoring touch from deep."
+    },
+    beach_blondes: {
+      tag: "Returning Broncos",
+      title: "Josh Jansen & Ryan Black",
+      stat: "Back on the Hardwood",
+      body: "Josh Jansen (spelled “Jenson” in Robin Hook’s script) and Ryan Black returned ready to stretch defenses and contribute key minutes throughout the MAC grind."
+    },
+    tractor: {
+      tag: "Nov 15, 1997 • Crisler Arena",
+      title: "Robert “Tractor” Traylor",
+      stat: "WMU 68, Michigan 63",
+      body: "Michigan’s towering, NBA-bound All-American big man Robert “Tractor” Traylor was supposed to overwhelm Western Michigan inside. Instead, Shaun Jackson and Aaron Toothman bodied him up and refused to blink in the season opener."
+    },
+    kimbrough_cross: {
+      tag: "Backcourt Wizardry",
+      title: "Jason Kimbrough’s Crossover",
+      stat: "Floor General",
+      body: "Point guard Jason Kimbrough broke down Big Ten defenders off the dribble all night at Crisler Arena, orchestrating WMU’s tempo and opening crisp kick-outs for his wings."
+    },
+    ann_arbor_shock: {
+      tag: "Statement Win • Nov 15, 1997",
+      title: "Shocking the Wolverines in Ann Arbor",
+      stat: "68–63 Final",
+      body: "Walking into Crisler Arena on opening night, the Brown and Gold stunned Michigan 68–63—a signature road victory that reverberated across college basketball and paid massive dividends on Selection Sunday."
+    },
+    michigan_duke: {
+      tag: "Dec 1997 • Transitive #1",
+      title: "“Hey, We’re Number One”",
+      stat: "WMU > MICH > #1 DUKE",
+      body: "Weeks after falling to Western Michigan, Michigan knocked off top-ranked Duke—giving Bronco Nation joyful bragging rights as the unofficial #1 team in America, if only for a day."
+    },
+    coach_d_106: {
+      tag: "Dec 3, 1997 • University Arena",
+      title: "Coach Bob Donewald’s Motion Offense",
+      stat: "WMU 106, Chicago State 62",
+      body: "Powered by Coach Bob Donewald’s crisp motion offense and Aaron Toothman’s bruising screens, the Broncos erupted for 106 points in a 44-point demolition of Chicago State."
+    },
+    triple_threat: {
+      tag: "Non-Conference Roll",
+      title: "Washington, Kimbrough & Johnson",
+      stat: "Unstoppable Trio",
+      body: "After dispatching Indiana State (74–58), UW-Milwaukee, and Wright State, Western’s high-octane trio of Saddi Washington, Jason Kimbrough, and Rashod Johnson had Kalamazoo buzzing."
+    },
+    hoosier_classic: {
+      tag: "Dec 27–28, 1997 • Indianapolis",
+      title: "Hoosier Classic at Market Square Arena",
+      stat: "W vs. Charlotte 81–65 • L vs. IU 63–70",
+      body: "WMU cruised past UNC Charlotte 81–65 to reach the Hoosier Classic final against Bob Knight (“The General”), A.J. Guyton, and Luke Recker’s Indiana Hoosiers. Western raced to an early lead and pushed IU to the brink, earning Saddi Washington Tournament MVP honors despite the narrow 70–63 defeat."
+    },
+    mac_preseason: {
+      tag: "MAC West Dominance",
+      title: "Picked Fourth, Playing Like Champions",
+      stat: "14–4 in MAC Play",
+      body: "Dismissed at #4 in the preseason MAC West poll, the Broncos tore through Northern Illinois, Bowling Green, Toledo, Akron, and ran their rivalry streak to 14 straight over Central Michigan."
+    },
+    earl_dial: {
+      tag: "Feb 21, 1998 • Ypsilanti, MI",
+      title: "Earl Boykins & Derrick Dial at EMU",
+      stat: "WMU 102, Eastern Michigan 82",
+      body: "Eastern Michigan boasted dynamic guards Earl Boykins (future NBA cult hero) and Derrick Dial. Backed by busloads of roaring WMU fans who took over Bowen Field House, the Broncos hung 102 points on the Eagles in a stunning 20-point road rout."
+    },
+    niu_title: {
+      tag: "Feb 23, 1998 • Kalamazoo, MI",
+      title: "Clinching a Piece of the MAC West Crown",
+      stat: "WMU 80, NIU 71",
+      body: "While Central Michigan upset Ball State in Mount Pleasant, Western Michigan took care of Northern Illinois 80–71 on Monday night at University Arena to lock up a share of the MAC West title."
+    },
+    muncie_trip: {
+      tag: "Late February 1998 • Muncie, IN",
+      title: "Battle on Ball State’s Home Floor",
+      stat: "Regular Season Finale",
+      body: "Emotionally and physically spent after back-to-back thrillers, the Broncos left everything on the hardwood in Muncie against co-champion Ball State before turning their eyes to the MAC Tournament."
+    },
+    charlie_coles: {
+      tag: "Feb 27, 1998 • University Arena",
+      title: "Coach Charlie Coles Collapses Courtside",
+      stat: "11:23 Left in 1st Half",
+      body: "In a terrifying moment during the MAC quarterfinal, Miami (OH) head coach Charlie Coles suffered cardiac arrest on the sideline. Arena physicians and medics performed CPR for roughly 20 minutes to save his life before rushing him to Bronson Hospital. Coach Coles survived and returned to coach again."
+    },
+    wally_five: {
+      tag: "Feb 27, 1998 • MAC Quarterfinal",
+      title: "Wally Szczerbiak & the 2-Hour Delay",
+      stat: "Miami (OH) 67, WMU 63",
+      body: "After an emotional two-hour delay following Coach Coles’ medical emergency, future NBA All-Star Wally Szczerbiak rallied the 7th-seeded RedHawks to edge Western Michigan 67–63."
+    },
+    dickie_v: {
+      tag: "Selection Sunday • March 8, 1998",
+      title: "Doubting Dickie V & The At-Large Bid",
+      stat: "#11 Seed • Midwest Region",
+      body: "After the quarterfinal upset, ESPN’s Dick Vitale publicly questioned whether WMU belonged in the Big Dance. But the Selection Committee respected the Broncos’ 20 wins, MAC West crown, and road victory at Michigan—awarding Western an at-large bid while Ball State went to the NIT."
+    },
+    clemson_upset: {
+      tag: "March 13, 1998 • United Center, Chicago",
+      title: "Rashod Johnson’s 32 & Eight Threes",
+      stat: "WMU 75, #6 Clemson 72",
+      body: "Playing the final 10 minutes with four fouls, Rashod Johnson caught fire on the United Center floor—draining a region-record-tying 8 three-pointers for 32 points, including a legendary late four-point play. Saddi Washington added 24 points and 7 rebounds as #11 Western Michigan shocked #6 Clemson 75–72 for the program’s unforgettable March Madness triumph."
+    },
+    robin_hook_signoff: {
+      tag: "Voice of the Broncos",
+      title: "Robin Hook’s Signature Salute",
+      stat: "March 18, 1998",
+      body: "Longtime WMU play-by-play broadcaster Robin Hook penned this tribute just days after the Broncos’ historic NCAA run concluded, closing with his iconic Kalamazoo radio sign-off: “It’s a great night to be a Bronco.”"
+    }
+  },
+
+  stanzas: [
+    {
+      id: "stanza-1",
+      numeral: "I",
+      chapter: "Midnight Madness",
+      date: "October 1997",
+      venue: "University Arena • Kalamazoo",
+      scoreboard: {
+        away: "BRONCOS",
+        awayScore: "97",
+        home: "SEASON",
+        homeScore: "98",
+        status: "TIP-OFF • MIDNIGHT MADNESS"
+      },
+      lines: [
+        [
+          { text: "It started at " },
+          { text: "midnight, an evening of madness", loreId: "midnight" },
+          { text: "," }
+        ],
+        [
+          { text: "With " },
+          { text: "Saddi, Aaron, Jason, and Shaun Jackson’s badness", loreId: "core_four" },
+          { text: "." }
+        ],
+        [
+          { text: "Newcomer " },
+          { text: "Isaac and a rookie named Lo", loreId: "newcomers" },
+          { text: "," }
+        ],
+        [
+          { text: "Vantimmeren’s elbows and Rashod Johnson’s glow", loreId: "vantimmeren_johnson" },
+          { text: "." }
+        ],
+        [
+          { text: "Blondes " },
+          { text: "Jenson and Black were back from the beach", loreId: "beach_blondes" },
+          { text: "." }
+        ],
+        [
+          { text: "Little did we know how far this team would reach." }
+        ]
+      ]
+    },
+    {
+      id: "stanza-2",
+      numeral: "II",
+      chapter: "Shock in Ann Arbor",
+      date: "November 15, 1997",
+      venue: "Crisler Arena • Ann Arbor",
+      scoreboard: {
+        away: "WESTERN MICH",
+        awayScore: "68",
+        home: "MICHIGAN",
+        homeScore: "63",
+        status: "FINAL • SEASON OPENER UPSET"
+      },
+      lines: [
+        [
+          { text: "They opened at Michigan with " },
+          { text: "a manchild named Tractor", loreId: "tractor" },
+          { text: "," }
+        ],
+        [
+          { text: "But with Jackson and Toothman, he wasn’t a factor." }
+        ],
+        [
+          { text: "With his " },
+          { text: "crossover dribble, Jason Kimbrough did tease", loreId: "kimbrough_cross" },
+          { text: "," }
+        ],
+        [
+          { text: "While Washington and Johnson knocked down a whole bunch of three’s." }
+        ],
+        [
+          { text: "When it was over, " },
+          { text: "Ann Arbor was in shock", loreId: "ann_arbor_shock" },
+          { text: "." }
+        ],
+        [
+          { text: "The Brown and Gold Broncos just cleaned the maize and blue’s clock." }
+        ]
+      ]
+    },
+    {
+      id: "stanza-3",
+      numeral: "III",
+      chapter: "Number One for a Day",
+      date: "Nov–Dec 1997",
+      venue: "University Arena • Non-Conference",
+      scoreboard: {
+        away: "CHI. STATE",
+        awayScore: "62",
+        home: "WESTERN MICH",
+        homeScore: "106",
+        status: "FINAL • MOTION OFFENSE ROLLING"
+      },
+      lines: [
+        [
+          { text: "Then " },
+          { text: "Michigan beat Duke", loreId: "michigan_duke" },
+          { text: ", so what did we say?" }
+        ],
+        [
+          { text: "“Hey, we’re number one.”  If only for a day." }
+        ],
+        [
+          { text: "Using " },
+          { text: "Coach D’s motion offense and Aaron Toothman’s picks", loreId: "coach_d_106" },
+          { text: "," }
+        ],
+        [
+          { text: "On Chicago State’s Cougars, they put up a hundred plus six." }
+        ],
+        [
+          { text: "The Sycamores, Milwaukee, Wright State were no match." }
+        ],
+        [
+          { text: "The Broncos had the " },
+          { text: "triple threat who opponents can’t catch", loreId: "triple_threat" },
+          { text: "." }
+        ],
+        [
+          { text: "Washington, Kimbrough, and Johnson on the run," }
+        ],
+        [
+          { text: "Brought joy to Western fans who said, “Wow, this is fun.”" }
+        ]
+      ]
+    },
+    {
+      id: "stanza-4",
+      numeral: "IV",
+      chapter: "Hoosier Classic & Attacking the MAC",
+      date: "Dec 1997 – Jan 1998",
+      venue: "Market Square Arena & MAC Play",
+      scoreboard: {
+        away: "WESTERN MICH",
+        awayScore: "63",
+        home: "INDIANA",
+        homeScore: "70",
+        status: "HOOSIER CLASSIC • SADDI MVP"
+      },
+      lines: [
+        [
+          { text: "At " },
+          { text: "Market Square Arena, UNC Charlotte did fall", loreId: "hoosier_classic" },
+          { text: "," }
+        ],
+        [
+          { text: "Bring on Luke Recker, A.J. Guyton, and The General, scowl and all." }
+        ],
+        [
+          { text: "They raced out to a lead in the Hoosier title game," }
+        ],
+        [
+          { text: "But dropped a close one that brought Saddi MVP fame." }
+        ],
+        [
+          { text: "Attack the MAC was now the coaching staff’s plea." }
+        ],
+        [
+          { text: "Preseason number four, you gotta be kidding me", loreId: "mac_preseason" },
+          { text: "." }
+        ],
+        [
+          { text: "Ask the Huskies, the Falcons, the Rockets, the Zips." }
+        ],
+        [
+          { text: "Good night, fourteen straight, on the CMU Chips." }
+        ]
+      ]
+    },
+    {
+      id: "stanza-5",
+      numeral: "V",
+      chapter: "The Rout in Ypsilanti",
+      date: "February 21, 1998",
+      venue: "Bowen Field House • Ypsilanti",
+      scoreboard: {
+        away: "WESTERN MICH",
+        awayScore: "102",
+        home: "EASTERN MICH",
+        homeScore: "82",
+        status: "FINAL • BUS LOADS OF FANS"
+      },
+      lines: [
+        [
+          { text: "At Eastern, " },
+          { text: "Earl and Dial were cocky as all get out", loreId: "earl_dial" },
+          { text: "," }
+        ],
+        [
+          { text: "But inspired by bus loads of fans, it was Western in a rout." }
+        ],
+        [
+          { text: "Twisting and turning through the EMU ‘D,’" }
+        ],
+        [
+          { text: "Super Saddi scored inside, while Rashod hit the three." }
+        ],
+        [
+          { text: "“The greatest game in school history,” many would say," }
+        ],
+        [
+          { text: "And now the Broncos controlled their own destiny." }
+        ]
+      ]
+    },
+    {
+      id: "stanza-6",
+      numeral: "VI",
+      chapter: "A Piece of the Title",
+      date: "February 23, 1998",
+      venue: "Kalamazoo & Muncie",
+      scoreboard: {
+        away: "N. ILLINOIS",
+        awayScore: "71",
+        home: "WESTERN MICH",
+        homeScore: "80",
+        status: "FINAL • MAC WEST CO-CHAMPS"
+      },
+      lines: [
+        [
+          { text: "Back home on Monday night, " },
+          { text: "Northern Illinois came calling", loreId: "niu_title" },
+          { text: "," }
+        ],
+        [
+          { text: "While in Mount Pleasant, Central sent the Ball Staters home balling." }
+        ],
+        [
+          { text: "The Broncos won their game and a piece of the title." }
+        ],
+        [
+          { text: "“You must maintain focus,” Coach Bob said. “That’s vital.”" }
+        ],
+        [
+          { text: "Down to " },
+          { text: "Muncie they went, a worn out bunch", loreId: "muncie_trip" },
+          { text: "." }
+        ],
+        [
+          { text: "They battled their hearts out, though Coach had a hunch," }
+        ],
+        [
+          { text: "That it wasn’t their night on the Cardinal’s home floor," }
+        ],
+        [
+          { text: "But the season’s not over, there’s the MAC tourney, and more." }
+        ]
+      ]
+    },
+    {
+      id: "stanza-7",
+      numeral: "VII",
+      chapter: "Heartbreak, Drama & Selection Sunday",
+      date: "Feb 27 – Mar 8, 1998",
+      venue: "University Arena & CBS Selection Show",
+      scoreboard: {
+        away: "MIAMI (OH)",
+        awayScore: "67",
+        home: "WESTERN MICH",
+        homeScore: "63",
+        status: "MAC QF • AT-LARGE BID EARNED"
+      },
+      lines: [
+        [
+          { text: "With a home court site for the first round of play," }
+        ],
+        [
+          { text: "The Broncos would host Charlie’s Redhawks that day." }
+        ],
+        [
+          { text: "The arena was filled to watch super talents," }
+        ],
+        [
+          { text: "When " },
+          { text: "Coach Coles went down hard, his life in the balance", loreId: "charlie_coles" },
+          { text: "." }
+        ],
+        [
+          { text: "The doctors on hand kept Charlie alive." }
+        ],
+        [
+          { text: "Then " },
+          { text: "Wally rose up and beat Western by ‘bout five", loreId: "wally_five" },
+          { text: "." }
+        ],
+        [
+          { text: "With a first round loss, " },
+          { text: "Dickie V would say", loreId: "dickie_v" },
+          { text: "," }
+        ],
+        [
+          { text: "“The Broncos aren’t worthy of postseason play.”" }
+        ],
+        [
+          { text: "But Saddi and his teammates held out hope," }
+        ],
+        [
+          { text: "The Committee would look past that loud mouth dope." }
+        ],
+        [
+          { text: "And low and behold, there it was on TV," }
+        ],
+        [
+          { text: "The Broncos were in, while Dick barked, “Can this be?”" }
+        ]
+      ]
+    },
+    {
+      id: "stanza-8",
+      numeral: "VIII",
+      chapter: "Dancing in Chicago",
+      date: "March 13, 1998",
+      venue: "United Center • Chicago, IL",
+      isFinale: true,
+      scoreboard: {
+        away: "#11 WESTERN",
+        awayScore: "75",
+        home: "#6 CLEMSON",
+        homeScore: "72",
+        status: "FINAL • NCAA FIRST ROUND UPSET"
+      },
+      lines: [
+        [
+          { text: "The Committee said, “Yes, Dick. The facts are plain to see.”" }
+        ],
+        [
+          { text: "Western, you’re dancing.  Ball State, N.I.T." }
+        ],
+        [
+          { text: "On to Chicago for a date in the dance," }
+        ],
+        [
+          { text: "Against Clemson’s Tigers, whose fans shouted, “No chance!”" }
+        ],
+        [
+          { text: "But little did they know how good Saddi would be," }
+        ],
+        [
+          { text: "And that " },
+          { text: "Johnson would hit 32, eight times three", loreId: "clemson_upset" },
+          { text: "." }
+        ],
+        [
+          { text: "When the horn went off, Bronco fans came unglued." }
+        ],
+        [
+          { text: "Western Michigan 75, Clemson 72.", isHighlightLine: true }
+        ],
+        [
+          { text: "Thanks seniors, you gave us a wonderful ride." }
+        ],
+        [
+          { text: "We’re happy you chose to be on Western’s side." }
+        ],
+        [
+          { text: "Best wishes from all of us, sitting here so." }
+        ],
+        [
+          { text: "Because of you all, " },
+          { text: "it’s a great night to be a Bronco.", loreId: "robin_hook_signoff", isHighlightLine: true }
+        ]
+      ]
+    }
+  ],
+
+  roster: [
+    {
+      name: "Saddi Washington",
+      role: "Senior Forward • Hoosier Classic MVP",
+      quote: "“Super Saddi scored inside…”",
+      note: "Scored 24 points & 7 rebounds against Clemson and earned Hoosier Classic MVP honors as the undeniable heartbeat of the 1997–98 Broncos."
+    },
+    {
+      name: "Rashod Johnson",
+      role: "Senior Guard/Forward • Sharp Shooter",
+      quote: "“…Johnson would hit 32, eight times three.”",
+      note: "Erupted for 32 points and 8 three-pointers—playing the final 10 minutes with four fouls—to bury #6 Clemson at the United Center."
+    },
+    {
+      name: "Jason Kimbrough",
+      role: "Senior Guard • Floor General",
+      quote: "“With his crossover dribble, Jason Kimbrough did tease…”",
+      note: "Anchored Western’s electric triple threat alongside Washington and Johnson, slicing through Big Ten and MAC defenses alike."
+    },
+    {
+      name: "Aaron Toothman",
+      role: "Forward/Center • Screen Setter",
+      quote: "“…Aaron Toothman’s picks…”",
+      note: "Set punishing screens in Coach Donewald’s motion offense and teamed with Shaun Jackson to neutralize Michigan’s “Tractor” Traylor."
+    },
+    {
+      name: "Shaun Jackson",
+      role: "Forward • Interior Enforcer",
+      quote: "“…Shaun Jackson’s badness.”",
+      note: "Brought fearless physicality to the paint from opening night in Ann Arbor all the way to March Madness in Chicago."
+    },
+    {
+      name: "Brad VanTimmeren",
+      role: "Forward • Glass Cleaner",
+      quote: "“Vantimmeren’s elbows…”",
+      note: "Toughness personified in the post—carving out space, grabbing tough rebounds, and setting the physical tone in MAC battles."
+    },
+    {
+      name: "Isaac Bullock",
+      role: "Forward/Center • Newcomer",
+      quote: "“Newcomer Isaac…”",
+      note: "Added length, athleticism, and valuable frontcourt depth to Western Michigan’s championship rotation."
+    },
+    {
+      name: "Carlos “Lo” Horton",
+      role: "Guard • Freshman Spark",
+      quote: "“…and a rookie named Lo,”",
+      note: "First-year Bronco who brought fresh energy and fearless minutes to the 1997–98 squad."
+    },
+    {
+      name: "Josh Jansen & Ryan Black",
+      role: "Returning Contributors",
+      quote: "“Blondes Jenson and Black were back from the beach.”",
+      note: "Returned ready to contribute shooting, hustle, and camaraderie to one of the tightest locker rooms in WMU history."
+    },
+    {
+      name: "Coach Bob Donewald",
+      role: "Head Coach • Architect of the Motion",
+      quote: "“‘You must maintain focus,’ Coach Bob said. ‘That’s vital.’”",
+      note: "Guided a team picked 4th in the MAC West to 21 wins, a division crown, an at-large NCAA bid, and an unforgettable Round-of-64 upset."
+    }
+  ],
+
+  // Rashod Johnson's 8 threes vs Clemson interactive moment
+  rashodThrees: [
+    { num: 1, x: 18, y: 68, label: "Left Wing Splash", desc: "Rashod opens up from the left wing—letting Clemson know early it’s going to be a long night." },
+    { num: 2, x: 82, y: 65, label: "Right Wing Catch & Shoot", desc: "Off a crisp motion screen, Johnson catches in rhythm and buries triple #2." },
+    { num: 3, x: 50, y: 80, label: "Top of the Key Dagger", desc: "Straightaway from deep—the Broncos build a commanding cushion at the United Center." },
+    { num: 4, x: 13, y: 36, label: "Left Corner Glow", desc: "Nothing but nylon from the corner as Bronco fans in Chicago roar." },
+    { num: 5, x: 76, y: 74, label: "Transition Pull-Up", desc: "Running the floor with Washington and Kimbrough, Rashod drills #5 in transition." },
+    { num: 6, x: 26, y: 76, label: "Four Fouls, Zero Fear", desc: "Playing the final 10 minutes with four fouls, Johnson refuses to sit—and buries #6." },
+    { num: 7, x: 87, y: 40, label: "Answering the Tigers’ Run", desc: "After Clemson storms back to take a late lead, Rashod steadies Western from the right side." },
+    { num: 8, x: 34, y: 79, label: "THE 4-POINT PLAY (1:31 LEFT!)", desc: "Splash #8 PLUS the foul! Rashod hits 32 points (eight times three), bows to the crowd, and seals Western Michigan 75, Clemson 72!" }
+  ]
+};
