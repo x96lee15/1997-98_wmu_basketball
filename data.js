@@ -174,7 +174,7 @@ window.BRONCO_DATA = {
           { text: "," }
         ],
         [
-          { text: "Vantimmeren’s elbows and Rashod Johnson’s glow", loreId: "vantimmeren_johnson" },
+          { text: "VanTimmeren’s elbows and Rashod Johnson’s glow", loreId: "vantimmeren_johnson" },
           { text: "." }
         ],
         [
@@ -546,7 +546,7 @@ window.BRONCO_DATA = {
     {
       name: "Brad VanTimmeren",
       role: "Forward • Glass Cleaner",
-      quote: "“Vantimmeren’s elbows…”",
+      quote: "“Brad VanTimmeren’s elbows…”",
       note: "Toughness personified in the post—carving out space, grabbing tough rebounds, and setting the physical tone in MAC battles."
     },
     {
