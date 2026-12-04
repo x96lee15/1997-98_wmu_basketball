@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>1997–98 Schedule &amp; Results — Salute to Bronco Basketball</title>
+  <meta
+    name="description"
+    content="Complete 29-game 1997–98 Western Michigan Broncos men's basketball schedule, scores, venues, MAC West standings, and direct links into Robin Hook's commemorative poem."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;0,9..144,800;1,9..144,500&family=JetBrains+Mono:wght@500;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="icon" type="image/png" href="assets/wmu-logo-1997.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="schedule-page">
+  <!-- Sticky Broadcast Navigation -->
+  <nav class="top-nav" id="top-nav" aria-label="Primary navigation">
+    <div class="nav-inner">
+      <a href="index.html" class="brand-mark">
+        <img src="assets/wmu-logo-1997.png" alt="Western Michigan Broncos 1997–98 logo" class="nav-wmu-logo" />
+        <span class="on-air-dot" aria-hidden="true"></span>
+        <span class="brand-text">BRONCO SALUTE <span class="brand-year">’98</span></span>
+      </a>
+
+      <div class="page-nav-links" aria-label="Site pages">
+        <a href="index.html" class="page-nav-link">The Poem</a>
+        <a href="schedule.html" class="page-nav-link active" aria-current="page">1997–98 Schedule</a>
+        <a href="index.html#united-center" class="page-nav-link">75–72 Replay</a>
+      </div>
+
+      <div class="nav-actions">
+        <a href="index.html" class="nav-pill nav-pill-gold">← Back to Poem</a>
+        <button
+          type="button"
+          class="nav-pill nav-pill-ghost"
+          id="schedule-print-btn"
+          title="Print the 1997–98 schedule and results"
+        >
+          Print
+        </button>
+      </div>
+    </div>
+    <div class="scroll-progress-track" aria-hidden="true">
+      <div class="scroll-progress-fill" id="scroll-progress-fill"></div>
+    </div>
+  </nav>
+
+  <!-- Compact Season Hero Masthead -->
+  <header class="hero schedule-hero" id="top">
+    <div class="hero-media" aria-hidden="true">
+      <img src="assets/hero-arena.jpg" alt="" class="hero-img" />
+      <div class="hero-scrim"></div>
+      <div class="film-grain"></div>
+    </div>
+
+    <div class="hero-content">
+      <div class="hero-logo-wrap">
+        <img
+          src="assets/wmu-logo-1997.png"
+          alt="1994–98 Western Michigan Broncos primary logo"
+          class="hero-wmu-logo"
+        />
+      </div>
+
+      <div class="hero-ticket-strip">
+        <span>1997–98 SEASON LOG</span>
+        <span class="sep">•</span>
+        <span>COACH BOB DONEWALD</span>
+        <span class="sep">•</span>
+        <span>29 GAMES</span>
+      </div>
+
+      <h1 class="hero-title schedule-hero-title">
+        Schedule &amp; <span class="gold-shimmer">Results</span>
+      </h1>
+
+      <p class="hero-subtitle">
+        Every game of Western Michigan’s 21–8 march—from shocking Michigan at Crisler Arena to
+        capturing a share of the MAC West crown and upsetting #6 Clemson in Chicago.
+      </p>
+
+      <div class="hero-stats-bar schedule-stats-bar" aria-label="1997–98 season splits">
+        <div class="stat-chip">
+          <span class="stat-val">21–8</span>
+          <span class="stat-lbl">Overall Record</span>
+        </div>
+        <div class="stat-chip">
+          <span class="stat-val">14–4</span>
+          <span class="stat-lbl">MAC West Co-Champs</span>
+        </div>
+        <div class="stat-chip">
+          <span class="stat-val">11–2</span>
+          <span class="stat-lbl">Home (Univ. Arena)</span>
+        </div>
+        <div class="stat-chip stat-chip-accent">
+          <span class="stat-val">78.8 / 70.4</span>
+          <span class="stat-lbl">PPG For / Against</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Schedule Content -->
+  <main class="schedule-shell">
+    <!-- Filter Controls + Dynamic Filter Summary -->
+    <section class="schedule-toolbar" aria-label="Filter games">
+      <div class="filter-pills" id="schedule-filters" role="tablist" aria-label="Game filters">
+        <button type="button" class="filter-pill active" data-filter="all" role="tab" aria-selected="true">
+          All Games <span class="filter-count" id="count-all">29</span>
+        </button>
+        <button type="button" class="filter-pill" data-filter="mac" role="tab" aria-selected="false">
+          MAC Play <span class="filter-count" id="count-mac">18</span>
+        </button>
+        <button type="button" class="filter-pill" data-filter="home" role="tab" aria-selected="false">
+          Home <span class="filter-count" id="count-home">13</span>
+        </button>
+        <button type="button" class="filter-pill" data-filter="road" role="tab" aria-selected="false">
+          Road &amp; Neutral <span class="filter-count" id="count-road">16</span>
+        </button>
+        <button type="button" class="filter-pill" data-filter="postseason" role="tab" aria-selected="false">
+          Postseason <span class="filter-count" id="count-postseason">3</span>
+        </button>
+        <button type="button" class="filter-pill" data-filter="poem" role="tab" aria-selected="false">
+          In the Poem <span class="filter-count" id="count-poem">21</span>
+        </button>
+      </div>
+
+      <div class="filter-summary" id="filter-summary" aria-live="polite">
+        <!-- Populated by schedule.js -->
+      </div>
+    </section>
+
+    <!-- Game Log Sections -->
+    <div id="schedule-groups" class="schedule-groups">
+      <!-- Populated by schedule.js -->
+    </div>
+
+    <!-- MAC West Final Standings -->
+    <section class="standings-section" aria-labelledby="standings-heading">
+      <div class="standings-header">
+        <div>
+          <p class="section-eyebrow">1997–98 MID-AMERICAN CONFERENCE</p>
+          <h2 class="section-heading" id="standings-heading">MAC West Final Standings</h2>
+        </div>
+        <p class="standings-sub">
+          Picked 4th in the preseason poll with a single first-place vote, the Broncos finished tied atop the division at 14–4.
+        </p>
+      </div>
+
+      <div class="standings-card">
+        <table class="standings-table">
+          <thead>
+            <tr>
+              <th scope="col">Team</th>
+              <th scope="col" class="num-col">MAC</th>
+              <th scope="col" class="num-col">Overall</th>
+              <th scope="col">Postseason / Finish</th>
+            </tr>
+          </thead>
+          <tbody id="standings-body">
+            <!-- Populated by schedule.js -->
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <img
+        src="assets/wmu-logo-1997.png"
+        alt="Western Michigan Broncos 1997–98 logo"
+        class="footer-wmu-logo"
+      />
+      <div class="footer-crest">BROWN &amp; GOLD • 1997–98</div>
+      <p class="footer-quote">“Because of you all, it’s a great night to be a Bronco.”</p>
+      <p class="footer-meta">
+        1997–98 Western Michigan University Men’s Basketball (21–8, 14–4 MAC West Co-Champions, NCAA Round of 32) •
+        <a href="index.html" class="footer-link">Return to Robin Hook’s Poem →</a>
+      </p>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="schedule.js"></script>
+</body>
+</html>

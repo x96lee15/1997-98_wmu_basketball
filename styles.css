@@ -168,6 +168,7 @@ body {
 
 .nav-pill {
   appearance: none;
+  text-decoration: none;
   border: 1px solid rgba(241, 196, 79, 0.3);
   background: rgba(255, 255, 255, 0.05);
   color: var(--cream-50);
@@ -1467,6 +1468,19 @@ body.clean-reading-mode .lore-trigger {
   color: rgba(250, 246, 238, 0.65);
 }
 
+.footer-link {
+  color: var(--gold-400);
+  text-decoration: none;
+  font-weight: 600;
+  border-bottom: 1px solid rgba(241, 196, 79, 0.4);
+  transition: color 0.18s ease, border-color 0.18s ease;
+}
+
+.footer-link:hover {
+  color: var(--gold-300);
+  border-color: var(--gold-300);
+}
+
 /* ==========================================================================
    Mobile Lore Drawer & Toast
    ========================================================================== */
@@ -1601,6 +1615,600 @@ body.clean-reading-mode .lore-trigger {
 }
 
 /* ==========================================================================
+   1997–98 Schedule & Results Page (schedule.html)
+   ========================================================================== */
+.page-nav-links {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.page-nav-link {
+  text-decoration: none;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: rgba(250, 246, 238, 0.75);
+  padding: 0.35rem 0.72rem;
+  border-radius: 999px;
+  border: 1px solid transparent;
+  transition: all 0.2s ease;
+}
+
+.page-nav-link:hover {
+  color: var(--gold-300);
+  border-color: rgba(241, 196, 79, 0.3);
+}
+
+.page-nav-link.active {
+  color: var(--brown-950);
+  background: var(--gold-400);
+  border-color: var(--gold-400);
+}
+
+.schedule-hero {
+  min-height: 62vh;
+  padding: 6.2rem 1.5rem 3.2rem;
+}
+
+.schedule-hero-title {
+  margin-bottom: 0.9rem;
+}
+
+.schedule-stats-bar {
+  margin-top: 1.5rem;
+}
+
+.schedule-shell {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 3rem 1.5rem 4.5rem;
+}
+
+.schedule-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem 1.5rem;
+  padding: 1.15rem 1.35rem;
+  background: #fffdf9;
+  border: 1px solid var(--border-warm);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-card);
+  margin-bottom: 2.4rem;
+}
+
+.filter-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.filter-pill {
+  appearance: none;
+  border: 1px solid rgba(73, 44, 29, 0.2);
+  background: var(--cream-100);
+  color: var(--brown-900);
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  padding: 0.46rem 0.8rem;
+  border-radius: 999px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  transition: all 0.18s ease;
+}
+
+.filter-pill:hover {
+  border-color: var(--gold-500);
+  background: var(--cream-200);
+}
+
+.filter-pill.active {
+  background: var(--brown-900);
+  color: var(--gold-300);
+  border-color: var(--brown-900);
+  box-shadow: 0 4px 12px rgba(34, 21, 15, 0.18);
+}
+
+.filter-count {
+  font-size: 0.66rem;
+  padding: 0.1rem 0.42rem;
+  border-radius: 999px;
+  background: rgba(73, 44, 29, 0.1);
+  color: inherit;
+}
+
+.filter-pill.active .filter-count {
+  background: rgba(241, 196, 79, 0.2);
+  color: var(--gold-300);
+}
+
+.filter-summary {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem;
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  color: var(--ink-500);
+}
+
+.filter-summary strong {
+  color: var(--brown-900);
+}
+
+.summary-sep {
+  color: var(--gold-500);
+}
+
+.schedule-groups {
+  display: flex;
+  flex-direction: column;
+  gap: 2.6rem;
+}
+
+.schedule-group-head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.schedule-group-title {
+  margin: 0.2rem 0 0;
+  font-family: var(--font-display);
+  font-size: clamp(1.45rem, 2.5vw, 1.95rem);
+  color: var(--brown-900);
+}
+
+.group-record-pill {
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--gold-300);
+  background: var(--brown-900);
+  border: 1px solid rgba(241, 196, 79, 0.45);
+  padding: 0.34rem 0.82rem;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+.schedule-table-wrap {
+  background: #fffdf9;
+  border: 1px solid var(--border-warm);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-card);
+  overflow: hidden;
+}
+
+.schedule-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.schedule-table thead th {
+  background: var(--brown-950);
+  color: var(--gold-300);
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: 0.85rem 1rem;
+  border-bottom: 2px solid var(--gold-500);
+}
+
+.schedule-table tbody td {
+  padding: 0.9rem 1rem;
+  border-bottom: 1px solid rgba(73, 44, 29, 0.1);
+  vertical-align: top;
+}
+
+.schedule-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.game-row {
+  transition: background 0.16s ease;
+}
+
+.game-row:hover {
+  background: rgba(241, 196, 79, 0.08);
+}
+
+.game-row.is-ncaa.is-win {
+  background: linear-gradient(90deg, rgba(241, 196, 79, 0.18), rgba(241, 196, 79, 0.05));
+}
+
+.col-date {
+  white-space: nowrap;
+  width: 138px;
+}
+
+.game-num {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  font-weight: 700;
+  color: var(--ink-500);
+  margin-right: 0.35rem;
+}
+
+.game-date {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--brown-900);
+}
+
+.opp-line {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.42rem;
+}
+
+.site-pill {
+  font-family: var(--font-mono);
+  font-size: 0.6rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  padding: 0.14rem 0.42rem;
+  border-radius: 4px;
+}
+
+.site-h {
+  background: rgba(73, 44, 29, 0.1);
+  color: var(--brown-800);
+}
+
+.site-a {
+  background: rgba(212, 160, 36, 0.2);
+  color: var(--brown-900);
+}
+
+.site-n {
+  background: var(--brown-900);
+  color: var(--gold-300);
+}
+
+.site-prefix {
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  color: var(--ink-500);
+}
+
+.opp-name {
+  font-family: var(--font-display);
+  font-size: 1.06rem;
+  font-weight: 700;
+  color: var(--brown-950);
+}
+
+.opp-meta-tag {
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  font-weight: 700;
+  color: var(--gold-600);
+  background: rgba(212, 160, 36, 0.16);
+  border: 1px solid rgba(212, 160, 36, 0.4);
+  padding: 0.1rem 0.45rem;
+  border-radius: 999px;
+}
+
+.venue-line {
+  margin-top: 0.2rem;
+  font-size: 0.82rem;
+  color: var(--ink-500);
+}
+
+.game-note {
+  margin: 0.4rem 0 0;
+  font-size: 0.84rem;
+  line-height: 1.45;
+  color: var(--ink-700);
+  max-width: 52ch;
+}
+
+.comp-tag {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  padding: 0.22rem 0.56rem;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+.phase-mac {
+  background: rgba(73, 44, 29, 0.1);
+  color: var(--brown-900);
+}
+
+.phase-nonconf {
+  background: rgba(73, 44, 29, 0.05);
+  color: var(--ink-500);
+  border: 1px solid rgba(73, 44, 29, 0.12);
+}
+
+.phase-mac-tourney {
+  background: rgba(154, 48, 36, 0.1);
+  color: #7c241b;
+  border: 1px solid rgba(154, 48, 36, 0.25);
+}
+
+.phase-ncaa {
+  background: linear-gradient(135deg, var(--gold-400), var(--gold-500));
+  color: var(--brown-950);
+}
+
+.col-result {
+  white-space: nowrap;
+}
+
+.result-cluster {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.48rem;
+}
+
+.res-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  border-radius: 6px;
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  font-weight: 700;
+}
+
+.res-w {
+  background: var(--brown-900);
+  color: var(--gold-400);
+}
+
+.res-l {
+  background: rgba(154, 48, 36, 0.14);
+  color: #8b261c;
+}
+
+.res-score {
+  font-family: var(--font-mono);
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--brown-950);
+  font-variant-numeric: tabular-nums;
+}
+
+.res-margin {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.margin-pos {
+  color: #2f6b3b;
+}
+
+.margin-neg {
+  color: #8b261c;
+}
+
+.col-record {
+  white-space: nowrap;
+}
+
+.rec-val {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--brown-900);
+}
+
+.conf-rec {
+  display: block;
+  font-size: 0.67rem;
+  font-weight: 500;
+  color: var(--ink-500);
+}
+
+.col-poem {
+  white-space: nowrap;
+}
+
+.poem-links-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 0.32rem;
+  align-items: flex-start;
+}
+
+.poem-link-chip {
+  display: inline-block;
+  text-decoration: none;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  font-weight: 700;
+  color: var(--brown-900);
+  background: rgba(212, 160, 36, 0.18);
+  border: 1px solid rgba(212, 160, 36, 0.45);
+  padding: 0.24rem 0.56rem;
+  border-radius: 999px;
+  transition: all 0.18s ease;
+}
+
+.poem-link-chip:hover {
+  background: var(--brown-900);
+  color: var(--gold-300);
+  border-color: var(--brown-900);
+}
+
+.poem-link-gold {
+  background: var(--gold-400);
+  color: var(--brown-950);
+  border-color: var(--gold-500);
+}
+
+.poem-link-muted {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: rgba(73, 44, 29, 0.3);
+}
+
+/* MAC West Standings Card */
+.standings-section {
+  margin-top: 3.5rem;
+}
+
+.standings-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1.15rem;
+}
+
+.standings-sub {
+  margin: 0;
+  max-width: 46ch;
+  font-size: 0.94rem;
+  color: var(--ink-500);
+}
+
+.standings-card {
+  background: #fffdf9;
+  border: 1px solid var(--border-warm);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-card);
+  overflow: hidden;
+}
+
+.standings-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.standings-table thead th {
+  background: var(--brown-950);
+  color: var(--gold-300);
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: 0.8rem 1.1rem;
+  border-bottom: 2px solid var(--gold-500);
+}
+
+.standings-table tbody td {
+  padding: 0.82rem 1.1rem;
+  border-bottom: 1px solid rgba(73, 44, 29, 0.1);
+  font-size: 0.94rem;
+}
+
+.standings-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.standings-table .num-col {
+  font-family: var(--font-mono);
+  font-size: 0.84rem;
+  font-weight: 700;
+  text-align: center;
+  width: 110px;
+}
+
+.standings-wmu {
+  background: rgba(241, 196, 79, 0.16);
+}
+
+.standings-wmu td {
+  color: var(--brown-950);
+}
+
+.standings-logo {
+  height: 20px;
+  width: auto;
+  vertical-align: -4px;
+  margin-right: 0.45rem;
+}
+
+.standings-note {
+  font-size: 0.86rem;
+  color: var(--ink-500);
+}
+
+.standings-wmu .standings-note {
+  color: var(--brown-900);
+  font-weight: 600;
+}
+
+@media (max-width: 920px) {
+  .page-nav-links {
+    display: none;
+  }
+
+  .schedule-table thead {
+    display: none;
+  }
+
+  .schedule-table,
+  .schedule-table tbody,
+  .schedule-table tr,
+  .schedule-table td {
+    display: block;
+    width: 100%;
+  }
+
+  .schedule-table tbody tr {
+    padding: 1rem 1.1rem;
+    border-bottom: 1px solid rgba(73, 44, 29, 0.14);
+  }
+
+  .schedule-table tbody td {
+    padding: 0.25rem 0;
+    border-bottom: none;
+  }
+
+  .col-date,
+  .col-result,
+  .col-record,
+  .col-poem {
+    width: auto;
+    white-space: normal;
+  }
+
+  .col-result {
+    margin-top: 0.35rem;
+  }
+
+  .conf-rec {
+    display: inline;
+    margin-left: 0.35rem;
+  }
+
+  .col-poem {
+    margin-top: 0.4rem;
+  }
+}
+
+/* ==========================================================================
    Commemorative Broadside Print Stylesheet
    ========================================================================== */
 @media print {
@@ -1615,8 +2223,28 @@ body.clean-reading-mode .lore-trigger {
   .intro-hint,
   .mobile-lore-drawer,
   .toast,
+  .schedule-toolbar,
+  .col-poem,
   #confetti-canvas {
     display: none !important;
+  }
+
+  .schedule-shell {
+    padding: 1rem 0 !important;
+  }
+
+  .schedule-table-wrap,
+  .standings-card {
+    box-shadow: none !important;
+    border: 1px solid #331f15 !important;
+  }
+
+  .schedule-table thead th,
+  .standings-table thead th {
+    background: #331f15 !important;
+    color: #ffffff !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
   }
 
   body {
