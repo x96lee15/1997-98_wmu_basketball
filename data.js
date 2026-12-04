@@ -29,9 +29,9 @@ window.BRONCO_DATA = {
     },
     newcomers: {
       tag: "Fresh Firepower",
-      title: "Isaac Bullock & Carlos “Lo” Horton",
+      title: "Isaac Bullock & Kylo “Lo” Jones",
       stat: "New Arrivals",
-      body: "Forward/center Isaac Bullock arrived with length and energy in the paint alongside freshman Carlos “Lo” Horton—giving the Broncos depth and spark off the bench."
+      body: "Forward/center Isaac Bullock arrived with length and energy in the paint alongside freshman guard Kylo “Lo” Jones—giving the Broncos depth and spark off the bench."
     },
     vantimmeren_johnson: {
       tag: "Grit & Silk",
@@ -556,7 +556,7 @@ window.BRONCO_DATA = {
       note: "Added length, athleticism, and valuable frontcourt depth to Western Michigan’s championship rotation."
     },
     {
-      name: "Carlos “Lo” Horton",
+      name: "Kylo “Lo” Jones",
       role: "Guard • Freshman Spark",
       quote: "“…and a rookie named Lo,”",
       note: "First-year Bronco who brought fresh energy and fearless minutes to the 1997–98 squad."
