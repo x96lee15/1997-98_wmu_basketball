@@ -20,6 +20,7 @@
     home: (g) => g.site === "H",
     road: (g) => g.site === "A" || g.site === "N",
     postseason: (g) => g.phase === "mac-tourney" || g.phase === "ncaa",
+    tourneyOpp: (g) => Boolean(g.oppPostseason),
     poem: (g) => Boolean(g.stanzaId)
   };
 
@@ -101,6 +102,10 @@
       ? `<span class="opp-meta-tag">${game.oppMeta}</span>`
       : "";
 
+    const postseasonHtml = game.oppPostseason
+      ? `<span class="postseason-tag postseason-${game.oppPostseason.toLowerCase()}" title="1998 ${game.oppPostseason} Tournament participant">${game.oppPostseason}</span>`
+      : "";
+
     const noteHtml = game.note
       ? `<p class="game-note">${game.note}</p>`
       : "";
@@ -116,6 +121,7 @@
             <span class="site-pill site-${game.site.toLowerCase()}">${siteBadgeText(game.site)}</span>
             <span class="site-prefix">${sitePrefix(game.site)}</span>
             <span class="opp-name">${game.opponent}</span>
+            ${postseasonHtml}
             ${oppMetaHtml}
           </div>
           <div class="venue-line">${game.venue} • ${game.city}</div>
@@ -210,6 +216,7 @@
             <td>
               ${row.highlight ? '<img src="assets/wmu-logo-1997.png" alt="" class="standings-logo" />' : ""}
               <strong>${row.team}</strong>
+              ${row.postseason ? `<span class="postseason-tag postseason-${row.postseason.toLowerCase()}" title="1998 ${row.postseason} Tournament participant">${row.postseason}</span>` : ""}
             </td>
             <td class="num-col">${row.conf}</td>
             <td class="num-col">${row.overall}</td>
