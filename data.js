@@ -1225,5 +1225,109 @@ window.BRONCO_DATA = {
       url: "https://wmubroncos.com/news/2022/12/20/mens-basketball-announces-25-year-anniversary-celebration-for-1998-mac-championship-team",
       badge: "Retrospective"
     }
+  ],
+
+  // "Where Are They Now?" — Researched post-1998 updates for players, Coach Donewald & Robin Hook
+  whereAreTheyNow: [
+    {
+      name: "Saddi Washington",
+      eraRole: "#24 • Senior Guard/Forward",
+      statusTag: "Big Ten Coaching",
+      category: "coaching",
+      headline: "Assistant Coach, Michigan State Spartans",
+      location: "East Lansing, MI",
+      summary:
+        "Inducted into the WMU Athletic Hall of Fame (2010) as Western’s 6th all-time leading scorer (1,688 pts). Drafted #1 overall in the 1998 CBA Draft and played seven pro seasons in the U.S. and Europe before coaching at Oakland (2006–2016) and Michigan (2016–2024, 2018 NCAA Final). Joined Tom Izzo’s staff at Michigan State in June 2024—helping guide MSU to a 30–7 Big Ten championship and Elite Eight run in 2025–26."
+    },
+    {
+      name: "Robin Hook",
+      eraRole: "Poem Author • Voice of the Broncos",
+      statusTag: "Still On Air",
+      category: "leadership",
+      headline: "Voice of the Broncos, WMU Athletics",
+      location: "Kalamazoo, MI",
+      summary:
+        "Still calling Bronco games more than four decades after starting at WMU in 1983–84. Reached a landmark 500th WMU football radio broadcast in October 2026 while continuing to serve Western Michigan athletics broadcast services—keeping “It’s a great night to be a Bronco” alive."
+    },
+    {
+      name: "Coach Bob Donewald Sr.",
+      eraRole: "Head Coach (1989–2000)",
+      statusTag: "Retired",
+      category: "leadership",
+      headline: "Retired Head Coach",
+      location: "Michigan",
+      summary:
+        "Guided WMU for 11 seasons (151–155, 1992 NIT, 1998 NCAA Round of 32) after an 11-year tenure at Illinois State (207–122) and serving under Bob Knight on Indiana’s undefeated 1976 National Championship staff. Now retired in Michigan with his wife, Cathy, while his son Bob Donewald Jr. (WMU ’93) coached in the NBA, China’s National Team, and major college programs."
+    },
+    {
+      name: "Aaron Toothman",
+      eraRole: "#34 • Senior Forward",
+      statusTag: "Education & Coaching",
+      category: "coaching",
+      headline: "PE Teacher & Head Girls Coach, Lakeshore High School",
+      location: "Stevensville, MI",
+      summary:
+        "Earned his bachelor’s in Elementary Education and master’s in Sports Administration from WMU, then built a 20+ year career teaching and coaching in Southwest Michigan. Teaches at Roosevelt Elementary (Lakeshore Public Schools), serves as head varsity girls basketball coach at Lakeshore High School, and is in the Granville (OH) High School Athletic Hall of Fame."
+    },
+    {
+      name: "Brad VanTimmeren",
+      eraRole: "#44 • Sophomore Forward",
+      statusTag: "Coaching & Legacy",
+      category: "coaching",
+      headline: "High School Coach & Bronco Basketball Dad",
+      location: "West Michigan",
+      summary:
+        "Stayed rooted in West Michigan basketball, coaching at the high school level including Grand Rapids Catholic Central. His daughter, Emily VanTimmeren, continued the family’s Brown & Gold legacy by playing collegiate basketball for Western Michigan after transferring from Miami."
+    },
+    {
+      name: "Shaun Jackson",
+      eraRole: "#33 • Junior Forward",
+      statusTag: "Counseling & Coaching",
+      category: "coaching",
+      headline: "Behavioral Counselor & Basketball Coach",
+      location: "Norfolk, VA",
+      summary:
+        "After earning his B.S. in Integrated Studies from WMU, Jackson returned home to Norfolk, Virginia. He built a career in student behavioral counseling (including with SECEP) while coaching local high school hoops—including at his alma mater, Maury High School—and coastal Virginia youth camps."
+    },
+    {
+      name: "Rashod Johnson",
+      eraRole: "#20 • Senior Guard",
+      statusTag: "Pro Alumnus",
+      category: "alumni",
+      headline: "Former Overseas Pro (British Basketball League)",
+      location: "Out of Public Spotlight",
+      summary:
+        "Forever remembered for his 32 points, 8 threes, and bow at the United Center, the Toledo native extended his playing career overseas after 1998—including a stint with the Birmingham Bullets in the British Basketball League—before transitioning quietly away from public basketball media."
+    },
+    {
+      name: "Jason Kimbrough",
+      eraRole: "#4 • Senior Point Guard",
+      statusTag: "Next Generation",
+      category: "alumni",
+      headline: "WMU Alumnus & Division I Basketball Dad",
+      location: "Out of Public Spotlight",
+      summary:
+        "After transferring from Iowa State to direct WMU’s 1997–98 backcourt, the Detroit St. Martin de Porres product stepped away from public coaching spotlights—while his son, Jason Kimbrough Jr., carried the family name back onto MAC courts playing Division I basketball at Bowling Green."
+    },
+    {
+      name: "Kylo “Lo” Jones",
+      eraRole: "#5 • Freshman Guard",
+      statusTag: "WMU Record Holder",
+      category: "alumni",
+      headline: "WMU All-Time Free-Throw Percentage Leader",
+      location: "Out of Public Spotlight",
+      summary:
+        "The rookie “Lo” from Orchard Lake St. Mary’s jumped to 14.0 PPG as a sophomore starter in 1998–99 (scoring 28 against Michigan State) and still holds #1 in Western Michigan history in career free-throw percentage (~90.5%). Lives privately outside public sports coverage."
+    },
+    {
+      name: "Bullock, Jansen, Black & Teammates",
+      eraRole: "#32 Bullock • #22 Jansen • #10 Black • #23 Horton • #50 Schultz • #35 Collins",
+      statusTag: "1997–98 Alumni",
+      category: "alumni",
+      headline: "Living Privately Beyond the Hardwood",
+      location: "Bronco Alumni",
+      summary:
+        "Key pieces of the 21–8 depth chart—including 40%+ three-point threat Isaac Bullock (Columbus, OH), Mount Pleasant All-State guard Josh Jansen, Waukesha forward Ryan Black, Carlos Horton, 6’10” center Ryan Schultz, and freshman Tony Collins—have kept private profiles outside public sports media since their seasons in Kalamazoo."
+    }
   ]
 };

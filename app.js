@@ -8,6 +8,8 @@
   const poemContainer = document.getElementById("poem-container");
   const jumpBar = document.getElementById("stanza-jump-bar");
   const rosterGrid = document.getElementById("roster-grid");
+  const whereNowGrid = document.getElementById("where-now-grid");
+  const whereNowFilterBtns = Array.from(document.querySelectorAll("#where-now-filters .filter-pill"));
   const scrollProgressFill = document.getElementById("scroll-progress-fill");
 
   // Scoreboard refs
@@ -184,6 +186,43 @@
       rosterGrid.appendChild(card);
     });
   }
+
+  function renderWhereAreTheyNow(category = "all") {
+    if (!whereNowGrid || !Array.isArray(DATA.whereAreTheyNow)) return;
+    const list =
+      category === "all"
+        ? DATA.whereAreTheyNow
+        : DATA.whereAreTheyNow.filter((p) => p.category === category);
+
+    whereNowGrid.innerHTML = list
+      .map(
+        (person) => `
+          <article class="where-card where-cat-${escapeHtml(person.category)}">
+            <div class="where-card-top">
+              <span class="where-status-tag">${escapeHtml(person.statusTag)}</span>
+              <span class="where-location">${escapeHtml(person.location)}</span>
+            </div>
+            <h3 class="where-name">${escapeHtml(person.name)}</h3>
+            <p class="where-era">${escapeHtml(person.eraRole)}</p>
+            <p class="where-headline">${escapeHtml(person.headline)}</p>
+            <p class="where-summary">${escapeHtml(person.summary)}</p>
+          </article>
+        `
+      )
+      .join("");
+  }
+
+  whereNowFilterBtns.forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const cat = btn.dataset.cat || "all";
+      whereNowFilterBtns.forEach((b) => {
+        const active = b === btn;
+        b.classList.toggle("active", active);
+        b.setAttribute("aria-selected", String(active));
+      });
+      renderWhereAreTheyNow(cat);
+    });
+  });
 
   function escapeHtml(str) {
     return String(str)
@@ -734,6 +773,7 @@
      ======================================================================== */
   renderPoem();
   renderRoster();
+  renderWhereAreTheyNow();
   renderShotChart();
   setupScrollTracking();
   updateScoreboard(0);

@@ -1416,6 +1416,148 @@ body.clean-reading-mode .lore-trigger {
 }
 
 /* ==========================================================================
+   Where Are They Now? Section
+   ========================================================================== */
+.where-now-section {
+  background: var(--cream-100);
+  border-top: 1px solid var(--border-warm);
+  padding: 4.8rem 1.5rem 5.2rem;
+}
+
+.where-now-inner {
+  max-width: 1180px;
+  margin: 0 auto;
+}
+
+.where-now-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1.5rem;
+  margin-bottom: 2.3rem;
+}
+
+.where-now-header .roster-sub {
+  max-width: 62ch;
+}
+
+.where-now-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(330px, 1fr));
+  gap: 1.35rem;
+}
+
+.where-card {
+  background: #fffdf9;
+  border: 1px solid var(--border-warm);
+  border-left: 4px solid var(--gold-500);
+  border-radius: var(--radius-md);
+  padding: 1.45rem 1.45rem 1.35rem;
+  box-shadow: 0 8px 24px rgba(34, 21, 15, 0.06);
+  display: flex;
+  flex-direction: column;
+  gap: 0.42rem;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-left-color 0.2s ease;
+}
+
+.where-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 16px 34px rgba(34, 21, 15, 0.11);
+}
+
+.where-cat-coaching {
+  border-left-color: var(--brown-800);
+}
+
+.where-cat-leadership {
+  border-left-color: var(--gold-500);
+}
+
+.where-cat-alumni {
+  border-left-color: rgba(140, 99, 13, 0.55);
+}
+
+.where-card-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.45rem;
+  margin-bottom: 0.15rem;
+}
+
+.where-status-tag {
+  font-family: var(--font-mono);
+  font-size: 0.64rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 0.18rem 0.54rem;
+  border-radius: 999px;
+  background: var(--brown-900);
+  color: var(--gold-300);
+}
+
+.where-cat-alumni .where-status-tag {
+  background: rgba(73, 44, 29, 0.1);
+  color: var(--brown-900);
+}
+
+.where-location {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  font-weight: 700;
+  color: var(--ink-500);
+}
+
+.where-name {
+  margin: 0.1rem 0 0;
+  font-family: var(--font-display);
+  font-size: 1.32rem;
+  font-weight: 800;
+  color: var(--brown-950);
+}
+
+.where-era {
+  margin: 0;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.04em;
+  color: var(--gold-600);
+}
+
+.where-headline {
+  margin: 0.3rem 0 0.15rem;
+  font-family: var(--font-display);
+  font-size: 1.02rem;
+  font-weight: 700;
+  color: var(--brown-800);
+  line-height: 1.35;
+}
+
+.where-summary {
+  margin: 0;
+  font-size: 0.92rem;
+  line-height: 1.58;
+  color: var(--ink-700);
+}
+
+.where-now-footnote {
+  margin: 2rem 0 0;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  color: var(--ink-500);
+  text-align: center;
+}
+
+@media (max-width: 640px) {
+  .where-now-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ==========================================================================
    Footer
    ========================================================================== */
 .site-footer {
@@ -2397,6 +2539,7 @@ body.clean-reading-mode .lore-trigger {
   .signature-actions,
   .united-center-section,
   .roster-section,
+  .where-now-section,
   .site-footer,
   .intro-hint,
   .mobile-lore-drawer,
