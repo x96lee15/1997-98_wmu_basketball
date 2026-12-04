@@ -2188,6 +2188,155 @@ body.clean-reading-mode .lore-trigger {
   font-weight: 600;
 }
 
+/* Archival Newspaper Chips & Press Box Grid */
+.lore-articles,
+.game-articles {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-top: 0.65rem;
+}
+
+.lore-articles {
+  margin-bottom: 0.85rem;
+}
+
+.lore-articles[hidden] {
+  display: none;
+}
+
+.archive-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.28rem;
+  text-decoration: none;
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  font-weight: 700;
+  color: var(--brown-800);
+  background: var(--cream-100);
+  border: 1px solid rgba(73, 44, 29, 0.22);
+  padding: 0.22rem 0.56rem;
+  border-radius: 999px;
+  transition: all 0.18s ease;
+}
+
+.archive-chip:hover {
+  background: var(--brown-900);
+  color: var(--gold-300);
+  border-color: var(--brown-900);
+}
+
+.press-section {
+  margin-top: 3.5rem;
+}
+
+.press-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.15rem;
+}
+
+.press-card {
+  display: flex;
+  flex-direction: column;
+  text-decoration: none;
+  background: #fffdf9;
+  border: 1px solid var(--border-warm);
+  border-top: 3px solid var(--gold-500);
+  border-radius: var(--radius-md);
+  padding: 1.2rem 1.25rem 1.1rem;
+  box-shadow: var(--shadow-card);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.press-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--gold-500);
+  box-shadow: 0 14px 30px rgba(34, 21, 15, 0.12);
+}
+
+.press-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-bottom: 0.55rem;
+}
+
+.press-outlet {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--gold-600);
+}
+
+.press-badge {
+  font-family: var(--font-mono);
+  font-size: 0.6rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--brown-800);
+  background: rgba(73, 44, 29, 0.08);
+  padding: 0.14rem 0.48rem;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+.press-title {
+  margin: 0 0 0.5rem;
+  font-family: var(--font-display);
+  font-size: 1.12rem;
+  line-height: 1.28;
+  color: var(--brown-950);
+}
+
+.press-summary {
+  margin: 0 0 1rem;
+  font-size: 0.88rem;
+  line-height: 1.5;
+  color: var(--ink-500);
+  flex: 1;
+}
+
+.press-card-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 0.65rem;
+  border-top: 1px solid rgba(73, 44, 29, 0.1);
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+}
+
+.press-date {
+  color: var(--ink-500);
+}
+
+.press-cta {
+  font-weight: 700;
+  color: var(--brown-900);
+}
+
+.press-card:hover .press-cta {
+  color: var(--gold-600);
+}
+
+@media (max-width: 960px) {
+  .press-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .press-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
 @media (max-width: 920px) {
   .page-nav-links {
     display: none;
@@ -2254,6 +2403,8 @@ body.clean-reading-mode .lore-trigger {
   .toast,
   .schedule-toolbar,
   .col-poem,
+  .game-articles,
+  .press-section,
   #confetti-canvas {
     display: none !important;
   }

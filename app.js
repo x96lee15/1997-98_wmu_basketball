@@ -25,6 +25,7 @@
   const loreStat = document.getElementById("lore-stat");
   const loreTitle = document.getElementById("lore-title");
   const loreBody = document.getElementById("lore-body");
+  const loreArticles = document.getElementById("lore-articles");
   const loreNavHint = document.getElementById("lore-nav-hint");
   const loreCycleBtn = document.getElementById("lore-cycle-btn");
 
@@ -35,6 +36,7 @@
   const drawerTitle = document.getElementById("drawer-title");
   const drawerStat = document.getElementById("drawer-stat");
   const drawerBody = document.getElementById("drawer-body");
+  const drawerArticles = document.getElementById("drawer-articles");
 
   // Navigation & action buttons
   const toggleLoreBtn = document.getElementById("toggle-lore-btn");
@@ -243,6 +245,22 @@
     return null;
   }
 
+  function renderLoreArticles(container, articles) {
+    if (!container) return;
+    if (!Array.isArray(articles) || articles.length === 0) {
+      container.innerHTML = "";
+      container.hidden = true;
+      return;
+    }
+    container.innerHTML = articles
+      .map(
+        (a) =>
+          `<a href="${a.url}" target="_blank" rel="noopener noreferrer" class="archive-chip"><span aria-hidden="true">↗</span> ${a.label}</a>`
+      )
+      .join("");
+    container.hidden = false;
+  }
+
   function renderLoreCard(loreId, hintText) {
     const entry = DATA.lore[loreId];
     if (!entry) return;
@@ -252,6 +270,7 @@
     loreStat.textContent = entry.stat;
     loreTitle.textContent = entry.title;
     loreBody.textContent = entry.body;
+    renderLoreArticles(loreArticles, entry.articles);
     if (hintText) {
       loreNavHint.textContent = hintText;
     } else {
@@ -280,6 +299,7 @@
       drawerTitle.textContent = entry.title;
       drawerStat.textContent = entry.stat;
       drawerBody.textContent = entry.body;
+      renderLoreArticles(drawerArticles, entry.articles);
       mobileDrawer.hidden = false;
       drawerClose.focus();
     }

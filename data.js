@@ -61,7 +61,10 @@ window.BRONCO_DATA = {
       tag: "Statement Win • Nov 15, 1997",
       title: "Shocking the Wolverines in Ann Arbor",
       stat: "68–63 Final",
-      body: "Walking into Crisler Arena on opening night, the Brown and Gold stunned Michigan 68–63—a signature road victory that reverberated across college basketball and paid massive dividends on Selection Sunday."
+      body: "Walking into Crisler Arena on opening night, the Brown and Gold stunned Michigan 68–63—a signature road victory that reverberated across college basketball and paid massive dividends on Selection Sunday.",
+      articles: [
+        { label: "Des Moines Register Clip (Nov 16, 1997)", url: "https://www.newspapers.com/clip/16811349/the_des_moines_register/" }
+      ]
     },
     michigan_duke: {
       tag: "Dec 1997 • Transitive #1",
@@ -91,7 +94,10 @@ window.BRONCO_DATA = {
       tag: "MAC West Dominance",
       title: "Picked Fourth, Playing Like Champions",
       stat: "14–4 in MAC Play",
-      body: "Dismissed at #4 in the preseason MAC West poll, the Broncos tore through Northern Illinois, Bowling Green, Toledo, Akron, and ran their rivalry streak to 14 straight over Central Michigan."
+      body: "Dismissed at #4 in the preseason MAC West poll, the Broncos tore through Northern Illinois, Bowling Green, Toledo, Akron, and ran their rivalry streak to 14 straight over Central Michigan.",
+      articles: [
+        { label: "Detroit Free Press Preseason Poll (Nov 6, 1997)", url: "https://www.newspapers.com/clip/16804549/199798_mac_mens_basketball_season/" }
+      ]
     },
     earl_dial: {
       tag: "Feb 21, 1998 • Ypsilanti, MI",
@@ -112,16 +118,22 @@ window.BRONCO_DATA = {
       body: "Emotionally and physically spent after back-to-back thrillers, the Broncos left everything on the hardwood in Muncie against co-champion Ball State before turning their eyes to the MAC Tournament."
     },
     charlie_coles: {
-      tag: "Feb 27, 1998 • University Arena",
+      tag: "Feb 28, 1998 • University Arena",
       title: "Coach Charlie Coles Collapses Courtside",
       stat: "11:23 Left in 1st Half",
-      body: "In a terrifying moment during the MAC quarterfinal, Miami head coach Charlie Coles suffered cardiac arrest on the sideline. Arena physicians and medics performed CPR for roughly 20 minutes to save his life before rushing him to Bronson Hospital. Coach Coles survived and returned to coach again."
+      body: "In a terrifying moment during the MAC quarterfinal, Miami head coach Charlie Coles suffered cardiac arrest on the sideline. Arena physicians and medics performed CPR for roughly 20 minutes to save his life before rushing him to Bronson Hospital. Coach Coles survived and returned to coach again.",
+      articles: [
+        { label: "Los Angeles Times (Mar 1, 1998)", url: "https://www.latimes.com/archives/la-xpm-1998-mar-01-sp-24448-story.html" }
+      ]
     },
     wally_five: {
-      tag: "Feb 27, 1998 • MAC Quarterfinal",
+      tag: "Feb 28, 1998 • MAC Quarterfinal",
       title: "Wally Szczerbiak & the 2-Hour Delay",
       stat: "Miami 67, WMU 63",
-      body: "After an emotional two-hour delay following Coach Coles’ medical emergency, future NBA All-Star Wally Szczerbiak rallied the 7th-seeded RedHawks to edge Western Michigan 67–63."
+      body: "After an emotional two-hour delay following Coach Coles’ medical emergency, future NBA All-Star Wally Szczerbiak rallied the 7th-seeded RedHawks to edge Western Michigan 67–63.",
+      articles: [
+        { label: "Los Angeles Times (Mar 1, 1998)", url: "https://www.latimes.com/archives/la-xpm-1998-mar-01-sp-24448-story.html" }
+      ]
     },
     dickie_v: {
       tag: "Selection Sunday • March 8, 1998",
@@ -133,13 +145,21 @@ window.BRONCO_DATA = {
       tag: "March 13, 1998 • United Center, Chicago",
       title: "Rashod Johnson’s 32 & Eight Threes",
       stat: "WMU 75, #6 Clemson 72",
-      body: "Playing the final 10 minutes with four fouls, Rashod Johnson caught fire on the United Center floor—draining a region-record-tying 8 three-pointers for 32 points, including a legendary late four-point play. Saddi Washington added 24 points and 7 rebounds as #11 Western Michigan shocked #6 Clemson 75–72 for the program’s unforgettable March Madness triumph."
+      body: "Playing the final 10 minutes with four fouls, Rashod Johnson caught fire on the United Center floor—draining a region-record-tying 8 three-pointers for 32 points, including a legendary late four-point play. Saddi Washington added 24 points and 7 rebounds as #11 Western Michigan shocked #6 Clemson 75–72 for the program’s unforgettable March Madness triumph.",
+      articles: [
+        { label: "CBS News (Mar 13, 1998)", url: "https://www.cbsnews.com/news/w-michigan-basks-in-glory-of-upset/" },
+        { label: "Los Angeles Times (Mar 14, 1998)", url: "https://www.latimes.com/archives/la-xpm-1998-mar-14-sp-28927-story.html" },
+        { label: "Washington Post (Mar 14, 1998)", url: "https://www.washingtonpost.com/archive/sports/1998/03/14/a-shooting-star-grounds-clemson/3bfeeb61-03b0-45ff-8bd1-2e4f74566230/" }
+      ]
     },
     robin_hook_signoff: {
       tag: "Voice of the Broncos",
       title: "Robin Hook’s Signature Salute",
       stat: "March 18, 1998",
-      body: "Longtime WMU play-by-play broadcaster Robin Hook penned this tribute just days after the Broncos’ historic NCAA run concluded, closing with his iconic Kalamazoo radio sign-off: “It’s a great night to be a Bronco.”"
+      body: "Longtime WMU play-by-play broadcaster Robin Hook penned this tribute just days after the Broncos’ historic NCAA run concluded, closing with his iconic Kalamazoo radio sign-off: “It’s a great night to be a Bronco.”",
+      articles: [
+        { label: "WMU 25th Anniversary Feature", url: "https://wmubroncos.com/news/2022/12/20/mens-basketball-announces-25-year-anniversary-celebration-for-1998-mac-championship-team" }
+      ]
     }
   },
 
@@ -606,7 +626,10 @@ window.BRONCO_DATA = {
       confRecord: "",
       stanzaId: "stanza-2",
       stanzaLabel: "Stanza II",
-      note: "12-point underdogs erased an 11-point deficit with a 26–10 closing run; Saddi Washington scored 33."
+      note: "12-point underdogs erased an 11-point deficit with a 26–10 closing run; Saddi Washington scored 33.",
+      articles: [
+        { label: "Des Moines Register Clip", url: "https://www.newspapers.com/clip/16811349/the_des_moines_register/" }
+      ]
     },
     {
       num: 2,
@@ -1063,7 +1086,10 @@ window.BRONCO_DATA = {
       confRecord: "",
       stanzaId: "stanza-7",
       stanzaLabel: "Stanza VII",
-      note: "Suspended ~2 hours after Miami coach Charlie Coles suffered cardiac arrest courtside; Wally Szczerbiak led the comeback."
+      note: "Suspended ~2 hours after Miami coach Charlie Coles suffered cardiac arrest courtside; Wally Szczerbiak led the comeback.",
+      articles: [
+        { label: "LA Times", url: "https://www.latimes.com/archives/la-xpm-1998-mar-01-sp-24448-story.html" }
+      ]
     },
     {
       num: 28,
@@ -1084,7 +1110,13 @@ window.BRONCO_DATA = {
       stanzaId: "stanza-8",
       stanzaLabel: "Stanza VIII",
       replayLink: "index.html#united-center",
-      note: "Rashod Johnson hit 8 threes (32 pts) & a go-ahead 4-point play; Saddi Washington added 24 in an iconic upset."
+      note: "Rashod Johnson hit 8 threes (32 pts) & a go-ahead 4-point play; Saddi Washington added 24 in an iconic upset.",
+      articles: [
+        { label: "CBS News", url: "https://www.cbsnews.com/news/w-michigan-basks-in-glory-of-upset/" },
+        { label: "LA Times", url: "https://www.latimes.com/archives/la-xpm-1998-mar-14-sp-28927-story.html" },
+        { label: "Washington Post", url: "https://www.washingtonpost.com/archive/sports/1998/03/14/a-shooting-star-grounds-clemson/3bfeeb61-03b0-45ff-8bd1-2e4f74566230/" },
+        { label: "Clemson Recap", url: "https://clemsontigers.com/news/1999/06/21/western-michigan-shocks-clemson" }
+      ]
     },
     {
       num: 29,
@@ -1104,7 +1136,10 @@ window.BRONCO_DATA = {
       confRecord: "",
       stanzaId: "stanza-8",
       stanzaLabel: "Stanza VIII",
-      note: "Season ended against eventual Final Four Cardinal in Chicago after a historic 21-win campaign."
+      note: "Season ended against eventual Final Four Cardinal in Chicago after a historic 21-win campaign.",
+      articles: [
+        { label: "LA Times", url: "https://www.latimes.com/archives/la-xpm-1998-mar-16-sp-29506-story.html" }
+      ]
     }
   ],
 
@@ -1115,5 +1150,80 @@ window.BRONCO_DATA = {
     { team: "Toledo", conf: "10–8", overall: "15–12", note: "" },
     { team: "Northern Illinois", conf: "6–12", overall: "10–16", note: "" },
     { team: "Central Michigan", conf: "3–15", overall: "5–21", note: "" }
+  ],
+
+  pressArchives: [
+    {
+      outlet: "Detroit Free Press",
+      date: "Nov 6, 1997",
+      title: "MAC Preseason Poll Picks WMU Fourth",
+      summary: "Preseason voters placed Western Michigan 4th in the MAC West with a single first-place vote—fueling Robin Hook’s “you gotta be kidding me” verse.",
+      url: "https://www.newspapers.com/clip/16804549/199798_mac_mens_basketball_season/",
+      badge: "Print Clip"
+    },
+    {
+      outlet: "Des Moines Register",
+      date: "Nov 16, 1997",
+      title: "Western Michigan Stuns Michigan 68–63 in Ann Arbor",
+      summary: "Archival morning-after coverage of Saddi Washington’s 33-point explosion and WMU’s 26–10 closing run at Crisler Arena.",
+      url: "https://www.newspapers.com/clip/16811349/the_des_moines_register/",
+      badge: "Print Clip"
+    },
+    {
+      outlet: "Los Angeles Times",
+      date: "Mar 1, 1998",
+      title: "Heart Attack in Game Fells Miami Coach Charlie Coles",
+      summary: "Dispatch from Kalamazoo after Coach Coles suffered cardiac arrest courtside and Miami rallied following a two-hour delay.",
+      url: "https://www.latimes.com/archives/la-xpm-1998-mar-01-sp-24448-story.html",
+      badge: "Archive"
+    },
+    {
+      outlet: "CBS News",
+      date: "Mar 13, 1998",
+      title: "W. Michigan Basks In Glory Of Upset",
+      summary: "Game-night feature on Rashod Johnson tying a regional record with eight threes (32 points), his decisive four-point play, and bowing to the United Center crowd.",
+      url: "https://www.cbsnews.com/news/w-michigan-basks-in-glory-of-upset/",
+      badge: "Archive"
+    },
+    {
+      outlet: "Los Angeles Times",
+      date: "Mar 14, 1998",
+      title: "1998 NCAA First Round: Western Michigan 75, Clemson 72",
+      summary: "National tournament coverage of #11 WMU’s first NCAA victory since 1976 in Chicago.",
+      url: "https://www.latimes.com/archives/la-xpm-1998-mar-14-sp-28927-story.html",
+      badge: "Archive"
+    },
+    {
+      outlet: "The Washington Post",
+      date: "Mar 14, 1998",
+      title: "A Shooting Star Grounds Clemson",
+      summary: "Washington Post dispatch chronicling Rashod Johnson and Saddi Washington leading the Broncos past the ACC’s Tigers.",
+      url: "https://www.washingtonpost.com/archive/sports/1998/03/14/a-shooting-star-grounds-clemson/3bfeeb61-03b0-45ff-8bd1-2e4f74566230/",
+      badge: "Archive"
+    },
+    {
+      outlet: "Clemson Athletics Archive",
+      date: "Mar 13, 1998",
+      title: "Western Michigan Shocks Clemson",
+      summary: "Full official game recap and box-score details from the opposing sideline at the United Center.",
+      url: "https://clemsontigers.com/news/1999/06/21/western-michigan-shocks-clemson",
+      badge: "Recap"
+    },
+    {
+      outlet: "Los Angeles Times",
+      date: "Mar 16, 1998",
+      title: "1998 NCAA Second Round: Stanford 83, Western Michigan 65",
+      summary: "Round-of-32 report as eventual Final Four participant Stanford ended WMU’s unforgettable 21-win season.",
+      url: "https://www.latimes.com/archives/la-xpm-1998-mar-16-sp-29506-story.html",
+      badge: "Archive"
+    },
+    {
+      outlet: "WMU Broncos Athletics",
+      date: "Dec 20, 2022",
+      title: "25-Year Anniversary Celebration for 1998 MAC Championship Team",
+      summary: "Quarter-century retrospective honoring Coach Bob Donewald and the 1997–98 roster at University Arena.",
+      url: "https://wmubroncos.com/news/2022/12/20/mens-basketball-announces-25-year-anniversary-celebration-for-1998-mac-championship-team",
+      badge: "Retrospective"
+    }
   ]
 };
