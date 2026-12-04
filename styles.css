@@ -103,6 +103,13 @@ body {
   white-space: nowrap;
 }
 
+.nav-wmu-logo {
+  height: 28px;
+  width: auto;
+  display: block;
+  filter: drop-shadow(0 1px 4px rgba(0, 0, 0, 0.55));
+}
+
 .brand-year {
   color: var(--gold-400);
 }
@@ -278,6 +285,19 @@ body {
   display: flex;
   flex-direction: column;
   align-items: center;
+}
+
+.hero-logo-wrap {
+  margin-bottom: 1.25rem;
+}
+
+.hero-wmu-logo {
+  height: clamp(76px, 11vw, 112px);
+  width: auto;
+  display: block;
+  filter:
+    drop-shadow(0 10px 26px rgba(0, 0, 0, 0.65))
+    drop-shadow(0 0 18px rgba(241, 196, 79, 0.28));
 }
 
 .hero-ticket-strip {
@@ -1410,6 +1430,16 @@ body.clean-reading-mode .lore-trigger {
   margin: 0 auto;
 }
 
+.footer-wmu-logo {
+  height: 58px;
+  width: auto;
+  display: block;
+  margin: 0 auto 1rem;
+  filter:
+    drop-shadow(0 4px 14px rgba(0, 0, 0, 0.5))
+    drop-shadow(0 0 12px rgba(241, 196, 79, 0.2));
+}
+
 .footer-crest {
   display: inline-block;
   font-family: var(--font-mono);
@@ -1604,6 +1634,15 @@ body.clean-reading-mode .lore-trigger {
 
   .hero-media {
     display: none !important;
+  }
+
+  .hero-logo-wrap {
+    margin-bottom: 0.5rem !important;
+  }
+
+  .hero-wmu-logo {
+    height: 54px !important;
+    filter: none !important;
   }
 
   .hero-ticket-strip {
