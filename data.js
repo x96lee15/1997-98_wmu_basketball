@@ -115,12 +115,12 @@ window.BRONCO_DATA = {
       tag: "Feb 27, 1998 • University Arena",
       title: "Coach Charlie Coles Collapses Courtside",
       stat: "11:23 Left in 1st Half",
-      body: "In a terrifying moment during the MAC quarterfinal, Miami (OH) head coach Charlie Coles suffered cardiac arrest on the sideline. Arena physicians and medics performed CPR for roughly 20 minutes to save his life before rushing him to Bronson Hospital. Coach Coles survived and returned to coach again."
+      body: "In a terrifying moment during the MAC quarterfinal, Miami head coach Charlie Coles suffered cardiac arrest on the sideline. Arena physicians and medics performed CPR for roughly 20 minutes to save his life before rushing him to Bronson Hospital. Coach Coles survived and returned to coach again."
     },
     wally_five: {
       tag: "Feb 27, 1998 • MAC Quarterfinal",
       title: "Wally Szczerbiak & the 2-Hour Delay",
-      stat: "Miami (OH) 67, WMU 63",
+      stat: "Miami 67, WMU 63",
       body: "After an emotional two-hour delay following Coach Coles’ medical emergency, future NBA All-Star Wally Szczerbiak rallied the 7th-seeded RedHawks to edge Western Michigan 67–63."
     },
     dickie_v: {
@@ -403,7 +403,7 @@ window.BRONCO_DATA = {
       date: "Feb 27 – Mar 8, 1998",
       venue: "University Arena & CBS Selection Show",
       scoreboard: {
-        away: "MIAMI (OH)",
+        away: "MIAMI",
         awayScore: "67",
         home: "WESTERN MICH",
         homeScore: "63",
