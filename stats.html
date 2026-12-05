@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>1997–98 Team Stats — WMU Basketball 1997–98</title>
+  <meta
+    name="description"
+    content="Official 1997–98 Western Michigan Broncos men's basketball team and player statistics: per-game averages, season totals, shooting splits, team vs. opponent comparisons, and stat leaders."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;0,9..144,800;1,9..144,500&family=JetBrains+Mono:wght@500;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="icon" type="image/png" href="assets/wmu-logo-1997.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="stats-page">
+  <!-- Sticky Broadcast Navigation -->
+  <nav class="top-nav" id="top-nav" aria-label="Primary navigation">
+    <div class="nav-inner">
+      <a href="index.html" class="brand-mark">
+        <img src="assets/wmu-logo-1997.png" alt="Western Michigan Broncos 1997–98 logo" class="nav-wmu-logo" />
+        <span class="on-air-dot" aria-hidden="true"></span>
+        <span class="brand-text">WMU Basketball <span class="brand-year">1997–98</span></span>
+      </a>
+
+      <div class="page-nav-links" aria-label="Site pages">
+        <a href="index.html" class="page-nav-link">The Poem</a>
+        <a href="schedule.html" class="page-nav-link">Schedule</a>
+        <a href="stats.html" class="page-nav-link active" aria-current="page">Team Stats</a>
+        <a href="index.html#where-now" class="page-nav-link">Where Now?</a>
+      </div>
+
+      <div class="nav-actions">
+        <a href="index.html" class="nav-pill nav-pill-gold">← Back to Poem</a>
+        <button
+          type="button"
+          class="nav-pill nav-pill-ghost"
+          id="stats-print-btn"
+          title="Print the 1997–98 team statistics"
+        >
+          Print
+        </button>
+      </div>
+    </div>
+    <div class="scroll-progress-track" aria-hidden="true">
+      <div class="scroll-progress-fill" id="scroll-progress-fill"></div>
+    </div>
+  </nav>
+
+  <!-- Season Stats Hero Masthead -->
+  <header class="hero schedule-hero" id="top">
+    <div class="hero-media" aria-hidden="true">
+      <img src="assets/hero-arena.jpg" alt="" class="hero-img" />
+      <div class="hero-scrim"></div>
+      <div class="film-grain"></div>
+    </div>
+
+    <div class="hero-content">
+      <div class="hero-logo-wrap">
+        <img
+          src="assets/wmu-logo-1997.png"
+          alt="1994–98 Western Michigan Broncos primary logo"
+          class="hero-wmu-logo"
+        />
+      </div>
+
+      <div class="hero-ticket-strip">
+        <span>1997–98 OFFICIAL STAT BOOK</span>
+        <span class="sep">•</span>
+        <span>21–8 OVERALL • 14–4 MAC</span>
+        <span class="sep">•</span>
+        <span>29 GAMES</span>
+      </div>
+
+      <h1 class="hero-title schedule-hero-title">
+        Team &amp; Player <span class="gold-shimmer">Stats</span>
+      </h1>
+
+      <p class="hero-subtitle">
+        Inside Coach Bob Donewald’s high-octane motion offense—40.9% from three, 74.6% at the stripe,
+        and a relentless +5.1 turnover margin powered by Western Michigan’s iconic triple threat.
+      </p>
+
+      <div class="hero-stats-bar schedule-stats-bar" aria-label="1997–98 team stat highlights">
+        <div class="stat-chip">
+          <span class="stat-val">78.8</span>
+          <span class="stat-lbl">PPG (+8.4 Margin)</span>
+        </div>
+        <div class="stat-chip">
+          <span class="stat-val">40.9%</span>
+          <span class="stat-lbl">3-Point FG (209–511)</span>
+        </div>
+        <div class="stat-chip">
+          <span class="stat-val">+5.1</span>
+          <span class="stat-lbl">Turnover Margin / Gm</span>
+        </div>
+        <div class="stat-chip stat-chip-accent">
+          <span class="stat-val">74.6%</span>
+          <span class="stat-lbl">Free Throws (477–639)</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Stats Content -->
+  <main class="schedule-shell stats-shell">
+    <!-- Stat Leaders Spotlight -->
+    <section class="leaders-section" aria-labelledby="leaders-heading">
+      <div class="standings-header">
+        <div>
+          <p class="section-eyebrow">1997–98 SEASON LEADERS</p>
+          <h2 class="section-heading" id="leaders-heading">Leading the Brown &amp; Gold</h2>
+        </div>
+        <p class="standings-sub">
+          Saddi Washington, Rashod Johnson, and Jason Kimbrough accounted for 63.8% of WMU’s 2,286 points and 163 of the team’s 275 steals.
+        </p>
+      </div>
+
+      <div class="leaders-grid" id="leaders-grid">
+        <!-- Populated by stats.js -->
+      </div>
+    </section>
+
+    <!-- Full Roster Statistics Table -->
+    <section class="stats-table-section" aria-labelledby="roster-stats-heading">
+      <div class="schedule-toolbar stats-toolbar">
+        <div>
+          <p class="section-eyebrow">INDIVIDUAL &amp; TEAM BOX NUMBERS</p>
+          <h2 class="schedule-group-title" id="roster-stats-heading">1997–98 Roster Statistics</h2>
+        </div>
+
+        <div class="filter-pills" id="stats-mode-tabs" role="tablist" aria-label="Statistics display mode">
+          <button type="button" class="filter-pill active" data-mode="perGame" role="tab" aria-selected="true">
+            Per Game
+          </button>
+          <button type="button" class="filter-pill" data-mode="totals" role="tab" aria-selected="false">
+            Season Totals
+          </button>
+          <button type="button" class="filter-pill" data-mode="shooting" role="tab" aria-selected="false">
+            Shooting Splits
+          </button>
+        </div>
+      </div>
+
+      <p class="stats-sort-hint">
+        Click any stat column header to sort players. Team and opponent totals stay pinned at the bottom.
+      </p>
+
+      <div class="schedule-table-wrap stats-table-scroll">
+        <table class="stats-table" id="roster-stats-table">
+          <thead id="stats-thead"></thead>
+          <tbody id="stats-tbody"></tbody>
+          <tfoot id="stats-tfoot"></tfoot>
+        </table>
+      </div>
+    </section>
+
+    <!-- Visual Comparison & Scoring Share -->
+    <section class="stats-visuals-grid" aria-label="Team comparison and scoring breakdown">
+      <!-- WMU vs Opponents Bars -->
+      <div class="stats-panel">
+        <p class="section-eyebrow">HEAD-TO-HEAD EFFICIENCY</p>
+        <h2 class="stats-panel-title">WMU vs. Opponents</h2>
+        <div class="compare-legend">
+          <span><i class="legend-swatch swatch-wmu"></i> Western Michigan</span>
+          <span><i class="legend-swatch swatch-opp"></i> Opponents</span>
+        </div>
+        <div class="compare-bars" id="compare-bars">
+          <!-- Populated by stats.js -->
+        </div>
+      </div>
+
+      <!-- Scoring Share Breakdown -->
+      <div class="stats-panel">
+        <p class="section-eyebrow">2,286 TOTAL POINTS</p>
+        <h2 class="stats-panel-title">Where the Points Came From</h2>
+        <p class="stats-panel-sub">
+          WMU’s famed “triple threat” of Washington, Johnson, and Kimbrough scored 1,459 points, backed by Shaun Jackson’s interior efficiency (.548 FG%) and sharp bench shooting from Isaac Bullock (.462 3P%) and Kylo Jones (.420 3P%).
+        </p>
+        <div class="scoring-stack-bar" id="scoring-stack-bar" role="img" aria-label="Team scoring distribution bar">
+          <!-- Populated by stats.js -->
+        </div>
+        <ul class="scoring-breakdown-list" id="scoring-breakdown-list">
+          <!-- Populated by stats.js -->
+        </ul>
+      </div>
+    </section>
+
+    <p class="where-now-footnote">
+      Official 1997–98 statistics via
+      <a href="https://wmubroncos.com/sports/2009/6/30/3758258.aspx" target="_blank" rel="noopener noreferrer" class="stats-source-link">Western Michigan University Athletics Archives ↗</a>
+      (29 games; team rebounds: 93; team turnovers: 3).
+    </p>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <img
+        src="assets/wmu-logo-1997.png"
+        alt="Western Michigan Broncos 1997–98 logo"
+        class="footer-wmu-logo"
+      />
+      <div class="footer-crest">BROWN &amp; GOLD • 1997–98</div>
+      <p class="footer-quote">“Because of you all, it’s a great night to be a Bronco.”</p>
+      <p class="footer-meta">
+        1997–98 Western Michigan University Men’s Basketball (21–8, 14–4 MAC West Co-Champions, NCAA Round of 32) •
+        <a href="index.html" class="footer-link">The Poem</a> •
+        <a href="schedule.html" class="footer-link">Schedule &amp; Results →</a>
+      </p>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="stats.js"></script>
+</body>
+</html>
