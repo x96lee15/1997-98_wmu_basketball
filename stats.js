@@ -150,7 +150,7 @@
       {
         category: "FREE-THROW LEADER",
         value: "93.3% FT",
-        name: "Kylo “Lo” Jones",
+        name: "Kylo Jones",
         detail: "28–30 at the stripe • .420 3P% as a freshman"
       }
     ];

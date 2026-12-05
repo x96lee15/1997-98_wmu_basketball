@@ -29,9 +29,9 @@ window.BRONCO_DATA = {
     },
     newcomers: {
       tag: "Fresh Firepower",
-      title: "Isaac Bullock & Kylo “Lo” Jones",
+      title: "Isaac Bullock & Kylo Jones",
       stat: "New Arrivals",
-      body: "Forward/center Isaac Bullock arrived with length and energy in the paint alongside freshman guard Kylo “Lo” Jones—giving the Broncos depth and spark off the bench."
+      body: "Forward/center Isaac Bullock arrived with length and energy in the paint alongside freshman guard Kylo Jones—giving the Broncos depth and spark off the bench."
     },
     vantimmeren_johnson: {
       tag: "Grit & Silk",
@@ -576,7 +576,7 @@ window.BRONCO_DATA = {
       note: "Added length, athleticism, and valuable frontcourt depth to Western Michigan’s championship rotation."
     },
     {
-      name: "Kylo “Lo” Jones",
+      name: "Kylo Jones",
       role: "Guard • Freshman Spark",
       quote: "“…and a rookie named Lo,”",
       note: "First-year Bronco who brought fresh energy and fearless minutes to the 1997–98 squad."
@@ -1310,7 +1310,7 @@ window.BRONCO_DATA = {
         "After transferring from Iowa State to direct WMU’s 1997–98 backcourt, the Detroit St. Martin de Porres product stepped away from public coaching spotlights—while his son, Jason Kimbrough Jr., carried the family name back onto MAC courts playing Division I basketball at Bowling Green."
     },
     {
-      name: "Kylo “Lo” Jones",
+      name: "Kylo Jones",
       eraRole: "#5 • Freshman Guard",
       statusTag: "WMU Record Holder",
       category: "alumni",
@@ -1463,7 +1463,7 @@ window.BRONCO_DATA = {
         min: 468
       },
       {
-        name: "Kylo “Lo” Jones",
+        name: "Kylo Jones",
         num: "5",
         cls: "Fr.",
         pos: "G",
