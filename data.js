@@ -85,10 +85,14 @@ window.BRONCO_DATA = {
       body: "After dispatching Indiana State (74–58), UW-Milwaukee, and Wright State, Western’s high-octane trio of Saddi Washington, Jason Kimbrough, and Rashod Johnson had Kalamazoo buzzing."
     },
     hoosier_classic: {
-      tag: "Dec 27–28, 1997 • Indianapolis",
+      tag: "Dec 27–28, 1997 • Indianapolis (Att: 12,501)",
       title: "Hoosier Classic at Market Square Arena",
-      stat: "W vs. Charlotte 81–65 • L vs. IU 63–70",
-      body: "WMU cruised past UNC Charlotte 81–65 to reach the Hoosier Classic final against Bob Knight (“The General”), A.J. Guyton, and Luke Recker’s Indiana Hoosiers. Western raced to an early lead and pushed IU to the brink, earning Saddi Washington Tournament MVP honors despite the narrow 70–63 defeat."
+      stat: "W vs. Charlotte 81–65 • L vs. IU 70–63",
+      body: "WMU cruised past UNC Charlotte 81–65 to meet Bob Knight (“The General”), A.J. Guyton, and Luke Recker’s Indiana Hoosiers. Western led 31–29 at halftime and 39–33 early in the second half, then rallied with Coach Donewald’s zone to pull within 61–60 (2:01 left) and 64–63 behind Saddi Washington (25 pts, Tournament MVP) and Rashod Johnson (23 pts, All-Tournament). Afterward, Knight told the Bloomington Herald-Times: “That’s the best defensive team we’ve played. A guy who can really coach is Donewald.” Hearing Washington won MVP, Knight added: “You people (the media) do get something right once in a while.”",
+      articles: [
+        { label: "Herald-Times B1 (Dec 29, 1997)", url: "https://www.newspapers.com/article/the-herald-times/211732129/" },
+        { label: "Herald-Times B4 (Dec 29, 1997)", url: "https://www.newspapers.com/article/the-herald-times/211732167/" }
+      ]
     },
     mac_preseason: {
       tag: "MAC West Dominance",
@@ -142,13 +146,15 @@ window.BRONCO_DATA = {
       body: "After the quarterfinal upset, ESPN’s Dick Vitale publicly questioned whether WMU belonged in the Big Dance. But the Selection Committee respected the Broncos’ 20 wins, MAC West crown, and road victory at Michigan—awarding Western an at-large bid while Ball State went to the NIT."
     },
     clemson_upset: {
-      tag: "March 13, 1998 • United Center, Chicago",
+      tag: "March 13, 1998 • United Center (Att: 21,158)",
       title: "Rashod Johnson’s 32 & Eight Threes",
       stat: "WMU 75, #6 Clemson 72",
-      body: "An 8-point underdog against preseason AP #5 Clemson, Western Michigan led 45–29 at 17:17 before Rashod Johnson picked up his fourth foul at 17:04 and sat for seven minutes. After Clemson roared ahead 63–57 with 4:42 left, Johnson erupted for 13 points (four threes) in under three minutes—finishing 8-of-15 from deep (32 pts) to break the WMU single-game 3PT record and tie the Midwest Regional mark. “When I made the basket on which I was fouled, I pointed to my heart,” Johnson told the Kalamazoo Gazette. “This is a team with a lot of heart. Don’t ever forget it.”",
+      body: "Before 21,158 at the United Center, 8-point underdog Western Michigan led 45–29 at 17:17 before Rashod Johnson picked up his fourth foul at 17:04 and sat until the 10:33 mark. After Clemson surged ahead 63–57 at 4:42, Saddi Washington scored to make it 63–59 and Johnson canned four straight threes (13 points in under three minutes; 18 down the stretch)—finishing 8-of-15 from deep (32 pts) to break WMU’s single-game record and tie EMU’s Brad Soucie (1988) and Iowa State’s Dedric Willoughby (1997) for the Midwest Regional mark. “When I made the basket on which I was fouled, I pointed to my heart,” Johnson told the Kalamazoo Gazette. “This is a team with a lot of heart. Don’t ever forget it.”",
       articles: [
         { label: "Kalamazoo Gazette C1 (Mar 14, 1998)", url: "https://www.newspapers.com/article/the-kalamazoo-gazette-kzoo-gazette-recap/211728855/" },
         { label: "Kalamazoo Gazette C2 (Mar 14, 1998)", url: "https://www.newspapers.com/article/the-kalamazoo-gazette/211729064/" },
+        { label: "Herald-Palladium (Mar 14, 1998)", url: "https://www.newspapers.com/article/the-herald-palladium/211731642/" },
+        { label: "San Antonio Express-News (Mar 14, 1998)", url: "https://www.newspapers.com/article/san-antonio-express-news/211731709/" },
         { label: "CBS News (Mar 13, 1998)", url: "https://www.cbsnews.com/news/w-michigan-basks-in-glory-of-upset/" },
         { label: "Los Angeles Times (Mar 14, 1998)", url: "https://www.latimes.com/archives/la-xpm-1998-mar-14-sp-28927-story.html" },
         { label: "Washington Post (Mar 14, 1998)", url: "https://www.washingtonpost.com/archive/sports/1998/03/14/a-shooting-star-grounds-clemson/3bfeeb61-03b0-45ff-8bd1-2e4f74566230/" }
@@ -647,31 +653,31 @@ window.BRONCO_DATA = {
       clemPts: "29",
       bugStatus: "17:17 2ND HALF • BRONCOS UP 16 (45–29)",
       label: "Peak 16-Point Lead Before Foul #4",
-      desc: "Western surges to 45–29 with 17:17 left—just 13 seconds before Rashod picks up his 4th foul at 17:04 and sits on the bench for seven tense minutes."
+      desc: "Western surges to 45–29 with 17:17 left—just 13 seconds before Rashod picks up his 4th foul at 17:04 and sits on the bench until returning at the 10:33 mark."
     },
     {
       num: 5,
       x: 76,
       y: 74,
       time: "2nd Half • Under 4:42 Left",
-      scoreAfter: "Starting 13-Pt Burst (Down 63–57)",
-      wmuPts: "60",
+      scoreAfter: "Starting 4 Straight Threes (Down 63–59)",
+      wmuPts: "62",
       clemPts: "63",
-      bugStatus: "UNDER 4:42 2H • 13-PT BURST BEGINS AFTER TIMEOUT",
-      label: "Sparking the 3-Minute Barrage",
-      desc: "After Clemson ties it 55–55 at 6:03 and grabs a 63–57 lead at 4:42, Coach Donewald calls timeout: “We don’t have to panic.” Johnson answers immediately—launching four threes (13 points) in under three minutes."
+      bugStatus: "UNDER 4:42 2H • 4 STRAIGHT RASHOD THREES BEGIN",
+      label: "Sparking Four Straight Threes",
+      desc: "Down 63–57 after Clemson’s 34–12 run, Coach Donewald calls timeout at 4:42 (“We don’t have to panic”). Following a Saddi Washington hoop (63–59), Rashod cans four straight threes—13 points in under three minutes (and 18 after returning at 10:33)."
     },
     {
       num: 6,
       x: 26,
       y: 76,
       time: "2nd Half • ~3:00–2:00 Left",
-      scoreAfter: "13-Pt Burst → Tied 65–65",
+      scoreAfter: "Back-to-Back Threes → Tied 65–65",
       wmuPts: "65",
       clemPts: "65",
       bugStatus: "LATE 2ND HALF • BRONCOS RALLY TO TIE 65–65",
       label: "Erasing the Six-Point Deficit",
-      desc: "Playing with four fouls, Johnson drills his second triple in rapid succession as Western wipes out Clemson’s 63–57 edge to knot the score at 65–65."
+      desc: "Playing with four fouls before 21,158 at the United Center, Johnson buries his second consecutive triple in the flurry—wiping out Clemson’s lead to tie it 65–65."
     },
     {
       num: 7,
@@ -684,7 +690,7 @@ window.BRONCO_DATA = {
       clemPts: "65",
       bugStatus: "1:31 2ND HALF • GO-AHEAD 4-POINT PLAY!",
       label: "THE 4-POINT PLAY (1:31 LEFT!)",
-      desc: "Tied 65–65, Johnson hits #7 while fouled by Johnny Miller (68–65) and sinks the FT for 69–65. “When I made the basket on which I was fouled, I pointed to my heart,” Johnson said. “This is a team with a lot of heart.”"
+      desc: "Tied 65–65, Johnson hits his third straight triple while knocked to the floor by Johnny Miller (68–65) and sinks the FT for 69–65. “When I made the basket on which I was fouled, I pointed to my heart,” Johnson said. “This is a team with a lot of heart.”"
     },
     {
       num: 8,
@@ -697,7 +703,7 @@ window.BRONCO_DATA = {
       clemPts: "68",
       bugStatus: "0:46 2ND HALF • UP-AND-UNDER DOUBLE-PUMP DAGGER!",
       label: "UP-AND-UNDER DOUBLE-PUMP (0:46!)",
-      desc: "After Greg Buckner’s 3-point play cuts it to 69–68, Rashod drains an unbelievable up-and-under double-pump three (#8 of 15—breaking the WMU single-game record!) for 72–68, before Saddi Washington clutches the final rebound to seal 75–72!"
+      desc: "After Greg Buckner’s 3-point play cuts it to 69–68, Rashod drills an up-and-under double-pump three with the shot clock winding down (“I only had two options: pass it or shoot it. I’ll always take No. 2”)—setting the WMU single-game record (8-of-15, 32 pts) for 72–68 before Saddi clutches the final rebound at 75–72!"
     }
   ],
 
@@ -867,7 +873,11 @@ window.BRONCO_DATA = {
       confRecord: "0–1",
       stanzaId: "stanza-4",
       stanzaLabel: "Stanza IV",
-      note: "Led Bob Knight’s Hoosiers 31–29 at halftime; Saddi Washington named Tournament MVP."
+      note: "Led Bob Knight’s Hoosiers 31–29 at halftime and 39–33 early in 2H before rallying to 64–63 late (Att: 12,501); Saddi Washington (25 pts) named MVP, Rashod Johnson (23 pts) All-Tournament. Knight called WMU “the best defensive team we’ve played.”",
+      articles: [
+        { label: "Herald-Times B1", url: "https://www.newspapers.com/article/the-herald-times/211732129/" },
+        { label: "Herald-Times B4", url: "https://www.newspapers.com/article/the-herald-times/211732167/" }
+      ]
     },
     {
       num: 10,
@@ -1204,10 +1214,12 @@ window.BRONCO_DATA = {
       stanzaId: "stanza-8",
       stanzaLabel: "Stanza VIII",
       replayLink: "index.html#united-center",
-      note: "8-point underdogs stunned Clemson behind Rashod Johnson’s WMU-record 8 threes (32 pts, including 13 in under 3 min) and Saddi Washington’s 24.",
+      note: "Before 21,158 at the United Center, 8-point underdogs stunned Clemson as Rashod Johnson hit a WMU-record 8 threes (32 pts; four straight threes for 13 pts in <3 min) and Saddi Washington added 24.",
       articles: [
         { label: "Kalamazoo Gazette C1", url: "https://www.newspapers.com/article/the-kalamazoo-gazette-kzoo-gazette-recap/211728855/" },
         { label: "Kalamazoo Gazette C2", url: "https://www.newspapers.com/article/the-kalamazoo-gazette/211729064/" },
+        { label: "Herald-Palladium", url: "https://www.newspapers.com/article/the-herald-palladium/211731642/" },
+        { label: "San Antonio Express-News", url: "https://www.newspapers.com/article/san-antonio-express-news/211731709/" },
         { label: "CBS News", url: "https://www.cbsnews.com/news/w-michigan-basks-in-glory-of-upset/" },
         { label: "LA Times", url: "https://www.latimes.com/archives/la-xpm-1998-mar-14-sp-28927-story.html" },
         { label: "Washington Post", url: "https://www.washingtonpost.com/archive/sports/1998/03/14/a-shooting-star-grounds-clemson/3bfeeb61-03b0-45ff-8bd1-2e4f74566230/" },
@@ -1270,6 +1282,29 @@ window.BRONCO_DATA = {
       badge: "Print Clip"
     },
     {
+      outlet: "The Herald-Times (Page B1)",
+      date: "Dec 29, 1997",
+      category: "season",
+      isClip: true,
+      featured: true,
+      title: "IU Bucks Broncos to Win Classic (Lead & Box Score)",
+      summary: "Gary McCann’s front-page Sports report and full official box score from Market Square Arena (Att: 12,501), as WMU led 31–29 at halftime behind Saddi Washington (25 pts, 5 reb) and Rashod Johnson (23 pts).",
+      url: "https://www.newspapers.com/article/the-herald-times/211732129/",
+      badge: "Print Clip"
+    },
+    {
+      outlet: "The Herald-Times (Page B4)",
+      date: "Dec 29, 1997",
+      category: "season",
+      isClip: true,
+      featured: true,
+      title: "Hoosiers Buck Broncos, 70–63 — Knight Praises Donewald & MVP Saddi",
+      summary: "Continuation detailing Coach Donewald’s second-half zone comeback (15–8 tear to pull within 61–60 at 2:01 and 64–63 late) and Bob Knight’s glowing postgame tribute to Western Michigan.",
+      quote: "“That’s the best defensive team we’ve played. A guy who can really coach is Donewald.” — Indiana Coach Bob Knight",
+      url: "https://www.newspapers.com/article/the-herald-times/211732167/",
+      badge: "Print Clip"
+    },
+    {
       outlet: "Los Angeles Times",
       date: "Mar 1, 1998",
       category: "season",
@@ -1300,6 +1335,28 @@ window.BRONCO_DATA = {
       summary: "Continuation of Jack Moss’s Clemson recap featuring Coach Donewald’s 4:42 timeout, Saddi Washington’s “take a stand or crumble” quote, and Rashod pointing to his heart after the 4-point play.",
       quote: "“When we lost our big lead, we know it was time to take a stand or crumble to the ground. I think the character of this basketball team showed out there today.” — Saddi Washington",
       url: "https://www.newspapers.com/article/the-kalamazoo-gazette/211729064/",
+      badge: "Print Clip"
+    },
+    {
+      outlet: "The Herald-Palladium (Page 15)",
+      date: "Mar 14, 1998",
+      category: "ncaa",
+      isClip: true,
+      title: "Johnson Keeps WMU in Big Show",
+      summary: "Jim McCurdy’s courtside column capturing Rashod Johnson’s four straight threes after Saddi Washington’s hoop at 63–57, tying Brad Soucie (EMU ’88) and Dedric Willoughby (Iowa St. ’97) for the Midwest Region 3PT record.",
+      quote: "“We came here to win a basketball game. We didn’t come here for media interviews or all the attention we’re getting.” — Jason Kimbrough",
+      url: "https://www.newspapers.com/article/the-herald-palladium/211731642/",
+      badge: "Print Clip"
+    },
+    {
+      outlet: "San Antonio Express-News (Page 16)",
+      date: "Mar 14, 1998",
+      category: "ncaa",
+      isClip: true,
+      title: "Midwest Chicago: RJ Comes Close to MJ at the United Center",
+      summary: "National dispatch noting the crowd of 21,158 at “the House That Jordan Built,” Rashod’s return at 10:33 to score 18 points down the stretch, and his shot-clock up-and-under dagger.",
+      quote: "“I only had two options at that point: pass it or shoot it. I’ll always take No. 2.” — Rashod Johnson",
+      url: "https://www.newspapers.com/article/san-antonio-express-news/211731709/",
       badge: "Print Clip"
     },
     {

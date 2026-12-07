@@ -46,23 +46,25 @@
     }
 
     grid.innerHTML = filtered
-      .map(
-        (item) => `
-          <a href="${item.url}" target="_blank" rel="noopener noreferrer" class="press-card${item.featured ? " press-card-featured" : ""}">
-            <div class="press-card-top">
-              <span class="press-outlet">${item.outlet}</span>
-              <span class="press-badge${item.isClip ? " press-badge-clip" : ""}">${item.badge}</span>
-            </div>
-            <h3 class="press-title">${item.title}</h3>
-            <p class="press-summary">${item.summary}</p>
-            ${item.quote ? `<blockquote class="press-card-quote">${item.quote}</blockquote>` : ""}
-            <div class="press-card-foot">
-              <span class="press-date">${item.date}</span>
-              <span class="press-cta">Read Article ↗</span>
-            </div>
-          </a>
-        `
-      )
+      .map((item) => {
+        const inner = `
+          <div class="press-card-top">
+            <span class="press-outlet">${item.outlet}</span>
+            <span class="press-badge${item.isClip ? " press-badge-clip" : ""}">${item.badge}</span>
+          </div>
+          <h3 class="press-title">${item.title}</h3>
+          <p class="press-summary">${item.summary}</p>
+          ${item.quote ? `<blockquote class="press-card-quote">${item.quote}</blockquote>` : ""}
+          <div class="press-card-foot">
+            <span class="press-date">${item.date}</span>
+            <span class="${item.url ? "press-cta" : "press-cta-muted"}">${item.url ? "Read Article ↗" : "Print Archive"}</span>
+          </div>
+        `;
+        const cls = `press-card${item.featured ? " press-card-featured" : ""}${item.url ? "" : " press-card-static"}`;
+        return item.url
+          ? `<a href="${item.url}" target="_blank" rel="noopener noreferrer" class="${cls}">${inner}</a>`
+          : `<article class="${cls}">${inner}</article>`;
+      })
       .join("");
   }
 
