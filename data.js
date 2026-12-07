@@ -145,8 +145,10 @@ window.BRONCO_DATA = {
       tag: "March 13, 1998 • United Center, Chicago",
       title: "Rashod Johnson’s 32 & Eight Threes",
       stat: "WMU 75, #6 Clemson 72",
-      body: "Playing the final 10 minutes with four fouls, Rashod Johnson caught fire on the United Center floor—draining a region-record-tying 8 three-pointers for 32 points, including a legendary late four-point play. Saddi Washington added 24 points and 7 rebounds as #11 Western Michigan shocked #6 Clemson 75–72 for the program’s unforgettable March Madness triumph.",
+      body: "An 8-point underdog against preseason AP #5 Clemson, Western Michigan led 45–29 at 17:17 before Rashod Johnson picked up his fourth foul at 17:04 and sat for seven minutes. After Clemson roared ahead 63–57 with 4:42 left, Johnson erupted for 13 points (four threes) in under three minutes—finishing 8-of-15 from deep (32 pts) to break the WMU single-game 3PT record and tie the Midwest Regional mark. “When I made the basket on which I was fouled, I pointed to my heart,” Johnson told the Kalamazoo Gazette. “This is a team with a lot of heart. Don’t ever forget it.”",
       articles: [
+        { label: "Kalamazoo Gazette C1 (Mar 14, 1998)", url: "https://www.newspapers.com/article/the-kalamazoo-gazette-kzoo-gazette-recap/211728855/" },
+        { label: "Kalamazoo Gazette C2 (Mar 14, 1998)", url: "https://www.newspapers.com/article/the-kalamazoo-gazette/211729064/" },
         { label: "CBS News (Mar 13, 1998)", url: "https://www.cbsnews.com/news/w-michigan-basks-in-glory-of-upset/" },
         { label: "Los Angeles Times (Mar 14, 1998)", url: "https://www.latimes.com/archives/la-xpm-1998-mar-14-sp-28927-story.html" },
         { label: "Washington Post (Mar 14, 1998)", url: "https://www.washingtonpost.com/archive/sports/1998/03/14/a-shooting-star-grounds-clemson/3bfeeb61-03b0-45ff-8bd1-2e4f74566230/" }
@@ -595,81 +597,81 @@ window.BRONCO_DATA = {
     }
   ],
 
-  // Rashod Johnson's 8 threes vs Clemson interactive moment (8-of-15 3PT, 32 pts)
-  // Exact clock & score verified for #7 (1:31 2H, 69–65) and #8 (0:46 2H, 72–68) via AP/CBS News & official box score;
-  // #1–#6 use verified game-phase checkpoints (no shot-by-shot 1998 play-by-play exists online).
+  // Rashod Johnson's 8 threes vs Clemson interactive moment (8-of-15 3PT, 32 pts — WMU single-game record)
+  // Timeline verified from Kalamazoo Gazette (Mar 14, 1998, Jack Moss), AP/CBS News, & official NCAA box score:
+  // #1–#4 came before his 4th foul at 17:04 2H (45–29 peak at 17:17); #5–#8 came in a 13-point burst in <3 min after 4:42 timeout (63–57).
   rashodThrees: [
     {
       num: 1,
       x: 18,
       y: 68,
-      time: "1st Half (clock unrecorded)",
+      time: "1st Half (before 17:04 2H)",
       scoreAfter: "1st Half → 37–25 Halftime",
       wmuPts: "37",
       clemPts: "25",
       bugStatus: "1ST HALF • WMU BUILT 37–25 HALFTIME LEAD",
       label: "Opening 1st-Half Splash",
-      desc: "With Clemson big man Harold Jamison picking up two fouls in the opening minute, Rashod heats up early as Western’s quickness puts the Tigers on their heels."
+      desc: "An 8-point underdog against preseason AP #5 Clemson, Western attacks early as Tigers big man Harold Jamison picks up two fouls in the opening minute."
     },
     {
       num: 2,
       x: 82,
       y: 65,
-      time: "1st Half (clock unrecorded)",
+      time: "1st Half (before 17:04 2H)",
       scoreAfter: "1st Half → 37–25 Halftime",
       wmuPts: "37",
       clemPts: "25",
       bugStatus: "1ST HALF • WMU 4-OF-12 FROM DEEP BEFORE BREAK",
-      label: "Right Wing Catch & Shoot",
-      desc: "Coming off crisp screens from Aaron Toothman and Shaun Jackson, Johnson buries another first-half triple as Clemson’s Greg Buckner sits scoreless with three fouls."
+      label: "Summer Jumper Paying Off",
+      desc: "“The book on me is that I’m a driver,” Johnson told the Kalamazoo Gazette. “I worked on an outside shot all summer. It has paid off.” Greg Buckner sits scoreless in the first half with three fouls."
     },
     {
       num: 3,
       x: 50,
       y: 80,
-      time: "1st Half (clock unrecorded)",
+      time: "1st Half (before 17:04 2H)",
       scoreAfter: "Halftime: WMU 37, Clemson 25",
       wmuPts: "37",
       clemPts: "25",
       bugStatus: "HALFTIME • WESTERN MICHIGAN LEADS BY 12",
       label: "First-Half Separation",
-      desc: "Western Michigan drains 4-of-12 from three before intermission and takes a commanding 37–25 halftime advantage at the United Center."
+      desc: "Off crisp screens from Aaron Toothman and Shaun Jackson, WMU takes a commanding 37–25 halftime lead at the United Center."
     },
     {
       num: 4,
       x: 13,
       y: 36,
-      time: "Early 2nd Half (clock unrecorded)",
-      scoreAfter: "Early 2H Lead: WMU 45, Clemson 29",
+      time: "Early 2nd Half (before 17:04)",
+      scoreAfter: "17:17 2H Peak: WMU 45, Clemson 29",
       wmuPts: "45",
       clemPts: "29",
-      bugStatus: "EARLY 2ND HALF • BRONCOS UP 16 (45–29)",
-      label: "Stretching the Cushion to 16",
-      desc: "WMU catches fire out of the locker room—going 7-of-12 from three in the second half—to push the upset margin all the way to 45–29."
+      bugStatus: "17:17 2ND HALF • BRONCOS UP 16 (45–29)",
+      label: "Peak 16-Point Lead Before Foul #4",
+      desc: "Western surges to 45–29 with 17:17 left—just 13 seconds before Rashod picks up his 4th foul at 17:04 and sits on the bench for seven tense minutes."
     },
     {
       num: 5,
       x: 76,
       y: 74,
-      time: "2nd Half (clock unrecorded)",
-      scoreAfter: "2nd Half • Holding Off Tiger Surge",
-      wmuPts: "57",
+      time: "2nd Half • Under 4:42 Left",
+      scoreAfter: "Starting 13-Pt Burst (Down 63–57)",
+      wmuPts: "60",
       clemPts: "63",
-      bugStatus: "2ND HALF • CLEMSON 34–12 RUN TO LEAD 63–57",
-      label: "Four Fouls, Zero Fear",
-      desc: "After picking up his fourth foul early in the second half, Johnson refuses to back down—playing the final 10 minutes without fouling out as Clemson surges on a 34–12 run."
+      bugStatus: "UNDER 4:42 2H • 13-PT BURST BEGINS AFTER TIMEOUT",
+      label: "Sparking the 3-Minute Barrage",
+      desc: "After Clemson ties it 55–55 at 6:03 and grabs a 63–57 lead at 4:42, Coach Donewald calls timeout: “We don’t have to panic.” Johnson answers immediately—launching four threes (13 points) in under three minutes."
     },
     {
       num: 6,
       x: 26,
       y: 76,
-      time: "Late 2nd Half (~4:00–2:00 left)",
-      scoreAfter: "Late 2H Rally → Tied 65–65",
+      time: "2nd Half • ~3:00–2:00 Left",
+      scoreAfter: "13-Pt Burst → Tied 65–65",
       wmuPts: "65",
       clemPts: "65",
       bugStatus: "LATE 2ND HALF • BRONCOS RALLY TO TIE 65–65",
-      label: "Answering Clemson’s 63–57 Lead",
-      desc: "Down six with just over four minutes left, Rashod and Saddi Washington answer back to wipe out the Tigers’ comeback and knot the game at 65–65."
+      label: "Erasing the Six-Point Deficit",
+      desc: "Playing with four fouls, Johnson drills his second triple in rapid succession as Western wipes out Clemson’s 63–57 edge to knot the score at 65–65."
     },
     {
       num: 7,
@@ -677,12 +679,12 @@ window.BRONCO_DATA = {
       y: 40,
       exact: true,
       time: "1:31 Left • 2nd Half",
-      scoreAfter: "WMU 69, Clemson 65 (after FT)",
+      scoreAfter: "WMU 69, Clemson 65 (68–65 + FT)",
       wmuPts: "69",
       clemPts: "65",
       bugStatus: "1:31 2ND HALF • GO-AHEAD 4-POINT PLAY!",
       label: "THE 4-POINT PLAY (1:31 LEFT!)",
-      desc: "Tied 65–65, Johnson drains triple #7 while knocked down by Johnny Miller—then sinks the free throw at 1:31 to put Western Michigan ahead 69–65!"
+      desc: "Tied 65–65, Johnson hits #7 while fouled by Johnny Miller (68–65) and sinks the FT for 69–65. “When I made the basket on which I was fouled, I pointed to my heart,” Johnson said. “This is a team with a lot of heart.”"
     },
     {
       num: 8,
@@ -693,9 +695,9 @@ window.BRONCO_DATA = {
       scoreAfter: "WMU 72, Clemson 68 (Final: 75–72)",
       wmuPts: "72",
       clemPts: "68",
-      bugStatus: "0:46 2ND HALF • LEAN-IN DAGGER (32 PTS, 8 3PM)",
-      label: "THE LEAN-IN DAGGER (0:46 LEFT!)",
-      desc: "Right after Greg Buckner’s 3-point play cuts it to 69–68, Rashod drills a lean-in three (#8 of 15!) for 72–68 with 0:46 left—waving his arms and bowing as WMU closes out 75–72!"
+      bugStatus: "0:46 2ND HALF • UP-AND-UNDER DOUBLE-PUMP DAGGER!",
+      label: "UP-AND-UNDER DOUBLE-PUMP (0:46!)",
+      desc: "After Greg Buckner’s 3-point play cuts it to 69–68, Rashod drains an unbelievable up-and-under double-pump three (#8 of 15—breaking the WMU single-game record!) for 72–68, before Saddi Washington clutches the final rebound to seal 75–72!"
     }
   ],
 
@@ -1202,8 +1204,10 @@ window.BRONCO_DATA = {
       stanzaId: "stanza-8",
       stanzaLabel: "Stanza VIII",
       replayLink: "index.html#united-center",
-      note: "Rashod Johnson hit 8 threes (32 pts) & a go-ahead 4-point play; Saddi Washington added 24 in an iconic upset.",
+      note: "8-point underdogs stunned Clemson behind Rashod Johnson’s WMU-record 8 threes (32 pts, including 13 in under 3 min) and Saddi Washington’s 24.",
       articles: [
+        { label: "Kalamazoo Gazette C1", url: "https://www.newspapers.com/article/the-kalamazoo-gazette-kzoo-gazette-recap/211728855/" },
+        { label: "Kalamazoo Gazette C2", url: "https://www.newspapers.com/article/the-kalamazoo-gazette/211729064/" },
         { label: "CBS News", url: "https://www.cbsnews.com/news/w-michigan-basks-in-glory-of-upset/" },
         { label: "LA Times", url: "https://www.latimes.com/archives/la-xpm-1998-mar-14-sp-28927-story.html" },
         { label: "Washington Post", url: "https://www.washingtonpost.com/archive/sports/1998/03/14/a-shooting-star-grounds-clemson/3bfeeb61-03b0-45ff-8bd1-2e4f74566230/" },
@@ -1268,6 +1272,22 @@ window.BRONCO_DATA = {
       summary: "Dispatch from Kalamazoo after Coach Coles suffered cardiac arrest courtside and Miami rallied following a two-hour delay.",
       url: "https://www.latimes.com/archives/la-xpm-1998-mar-01-sp-24448-story.html",
       badge: "Archive"
+    },
+    {
+      outlet: "Kalamazoo Gazette (Page C1)",
+      date: "Mar 14, 1998",
+      title: "WOW! How ’bout them Broncos! — Western Stuns Clemson",
+      summary: "Jack Moss’s front-page Sports dispatch (with Tim Broekema’s iconic photo of Rashod Johnson jumping onto the media table) detailing Johnson’s 13-point burst in under 3 minutes and summer shooting work.",
+      url: "https://www.newspapers.com/article/the-kalamazoo-gazette-kzoo-gazette-recap/211728855/",
+      badge: "Print Clip"
+    },
+    {
+      outlet: "Kalamazoo Gazette (Page C2)",
+      date: "Mar 14, 1998",
+      title: "“This Is a Team With a Lot of Heart. Don’t Ever Forget It.”",
+      summary: "Continuation of Jack Moss’s Clemson recap featuring Coach Donewald’s 4:42 timeout, Saddi Washington’s “take a stand or crumble” quote, and Rashod pointing to his heart after the 4-point play.",
+      url: "https://www.newspapers.com/article/the-kalamazoo-gazette/211729064/",
+      badge: "Print Clip"
     },
     {
       outlet: "CBS News",
