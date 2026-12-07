@@ -7,12 +7,27 @@
   if (!DATA || !Array.isArray(DATA.schedule)) return;
 
   const games = DATA.schedule;
+  const opponents = DATA.opponents || {};
   const groupsContainer = document.getElementById("schedule-groups");
   const filterButtons = Array.from(document.querySelectorAll("#schedule-filters .filter-pill"));
   const filterSummary = document.getElementById("filter-summary");
   const standingsBody = document.getElementById("standings-body");
   const scrollProgressFill = document.getElementById("scroll-progress-fill");
   const printBtn = document.getElementById("schedule-print-btn");
+
+  // Opponent scouting popover refs
+  const popover = document.getElementById("opp-popover");
+  const popConf = document.getElementById("opp-pop-conf");
+  const popPost = document.getElementById("opp-pop-post");
+  const popClose = document.getElementById("opp-pop-close");
+  const popName = document.getElementById("opp-pop-name");
+  const popRecord = document.getElementById("opp-pop-record");
+  const popRecap = document.getElementById("opp-pop-recap");
+  const popH2h = document.getElementById("opp-pop-h2h");
+
+  let activeAnchor = null;
+  let popoverPinned = false;
+  let hideTimer = null;
 
   const FILTERS = {
     all: () => true,
@@ -130,7 +145,7 @@
           <div class="opp-line">
             <span class="site-pill site-${game.site.toLowerCase()}">${siteBadgeText(game.site)}</span>
             <span class="site-prefix">${sitePrefix(game.site)}</span>
-            <span class="opp-name">${game.opponent}</span>
+            <button type="button" class="opp-name opp-scout-btn" data-opponent="${game.opponent}" aria-haspopup="dialog">${game.opponent}</button>
             ${postseasonHtml}
             ${oppMetaHtml}
           </div>
@@ -226,7 +241,11 @@
           <tr class="${row.highlight ? "standings-wmu" : ""}">
             <td>
               ${row.highlight ? '<img src="assets/wmu-logo-1997.png" alt="" class="standings-logo" />' : ""}
-              <strong>${row.team}</strong>
+              ${
+                !row.highlight && opponents[row.team]
+                  ? `<button type="button" class="standings-scout-btn opp-scout-btn" data-opponent="${row.team}" aria-haspopup="dialog">${row.team}</button>`
+                  : `<strong>${row.team}</strong>`
+              }
               ${row.postseason ? `<span class="postseason-tag postseason-${row.postseason.toLowerCase()}" title="1998 ${row.postseason} Tournament participant">${row.postseason}</span>` : ""}
             </td>
             <td class="num-col">${row.conf}</td>
@@ -237,6 +256,156 @@
       )
       .join("");
   }
+
+  function getHeadToHeadSummary(oppKey) {
+    const meetings = games.filter((g) => g.opponent === oppKey);
+    if (!meetings.length) return "";
+    const wins = meetings.filter((g) => g.result === "W").length;
+    const losses = meetings.length - wins;
+    const details = meetings
+      .map((g) => {
+        const hi = Math.max(g.wmu, g.opp);
+        const lo = Math.min(g.wmu, g.opp);
+        return `${g.result} ${hi}–${lo}${g.ot ? ` ${g.ot}` : ""}`;
+      })
+      .join(", ");
+    return `WMU vs. ${oppKey} (1997–98): <strong>${wins}–${losses}</strong> (${details})`;
+  }
+
+  function positionPopover(anchor) {
+    if (!popover || !anchor) return;
+    const rect = anchor.getBoundingClientRect();
+    const popRect = popover.getBoundingClientRect();
+    const pad = 12;
+
+    let left = rect.left;
+    if (left + popRect.width > window.innerWidth - pad) {
+      left = window.innerWidth - popRect.width - pad;
+    }
+    if (left < pad) left = pad;
+
+    let top = rect.bottom + 8;
+    if (top + popRect.height > window.innerHeight - pad) {
+      const above = rect.top - popRect.height - 8;
+      if (above >= pad) {
+        top = above;
+      } else {
+        top = Math.max(pad, window.innerHeight - popRect.height - pad);
+      }
+    }
+
+    popover.style.left = `${Math.round(left)}px`;
+    popover.style.top = `${Math.round(top)}px`;
+  }
+
+  function showOpponentPopover(anchor, pin = false) {
+    if (!popover || !anchor) return;
+    const oppKey = anchor.dataset.opponent;
+    const info = opponents[oppKey];
+    if (!info) return;
+
+    clearTimeout(hideTimer);
+    activeAnchor = anchor;
+    if (pin) popoverPinned = true;
+
+    popConf.textContent = info.conference;
+    popPost.textContent = info.postseason;
+    popPost.className = `opp-pop-post tier-${info.postseasonTier || "none"}`;
+    popName.textContent = info.fullName;
+    popRecord.innerHTML = `<strong>${info.record}</strong> Overall <span class="pop-sep">•</span> ${info.confFinish}`;
+    popRecap.textContent = info.recap;
+    popH2h.innerHTML = getHeadToHeadSummary(oppKey);
+
+    popover.classList.toggle("is-pinned", popoverPinned);
+    popover.hidden = false;
+    positionPopover(anchor);
+  }
+
+  function hideOpponentPopover(force = false) {
+    if (!popover) return;
+    if (popoverPinned && !force) return;
+    popover.hidden = true;
+    popover.classList.remove("is-pinned");
+    popoverPinned = false;
+    activeAnchor = null;
+  }
+
+  function scheduleHidePopover() {
+    if (popoverPinned) return;
+    clearTimeout(hideTimer);
+    hideTimer = setTimeout(() => hideOpponentPopover(false), 180);
+  }
+
+  // Event delegation for hover, focus, and click/tap on any opponent button
+  document.addEventListener("pointerover", (e) => {
+    if (e.pointerType !== "mouse" || popoverPinned) return;
+    const btn = e.target.closest(".opp-scout-btn");
+    if (btn) showOpponentPopover(btn, false);
+  });
+
+  document.addEventListener("pointerout", (e) => {
+    if (e.pointerType !== "mouse" || popoverPinned) return;
+    const btn = e.target.closest(".opp-scout-btn");
+    if (btn) scheduleHidePopover();
+  });
+
+  document.addEventListener("focusin", (e) => {
+    const btn = e.target.closest(".opp-scout-btn");
+    if (btn && !popoverPinned) showOpponentPopover(btn, false);
+  });
+
+  document.addEventListener("focusout", (e) => {
+    const btn = e.target.closest(".opp-scout-btn");
+    if (btn && !popoverPinned) scheduleHidePopover();
+  });
+
+  document.addEventListener("click", (e) => {
+    const btn = e.target.closest(".opp-scout-btn");
+    if (btn) {
+      e.preventDefault();
+      if (popoverPinned && activeAnchor === btn && !popover.hidden) {
+        hideOpponentPopover(true);
+      } else {
+        showOpponentPopover(btn, true);
+      }
+      return;
+    }
+    if (popover && !popover.hidden && !popover.contains(e.target)) {
+      hideOpponentPopover(true);
+    }
+  });
+
+  if (popover) {
+    popover.addEventListener("pointerenter", () => clearTimeout(hideTimer));
+    popover.addEventListener("pointerleave", () => scheduleHidePopover());
+  }
+
+  if (popClose) {
+    popClose.addEventListener("click", () => hideOpponentPopover(true));
+  }
+
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && popover && !popover.hidden) {
+      hideOpponentPopover(true);
+    }
+  });
+
+  window.addEventListener(
+    "scroll",
+    () => {
+      updateScrollProgress();
+      if (popover && !popover.hidden && activeAnchor) {
+        positionPopover(activeAnchor);
+      }
+    },
+    { passive: true }
+  );
+
+  window.addEventListener("resize", () => {
+    if (popover && !popover.hidden && activeAnchor) {
+      positionPopover(activeAnchor);
+    }
+  });
 
   function updateScrollProgress() {
     if (!scrollProgressFill) return;
@@ -261,8 +430,6 @@
   if (printBtn) {
     printBtn.addEventListener("click", () => window.print());
   }
-
-  window.addEventListener("scroll", updateScrollProgress, { passive: true });
 
   updateFilterCounts();
   renderSchedule();

@@ -140,6 +140,10 @@
       </div>
     </section>
 
+    <p class="schedule-scout-hint">
+      Hover or tap any <span class="hint-underline">opponent name</span> for their 1997–98 final record, conference finish, and postseason recap.
+    </p>
+
     <!-- Game Log Sections -->
     <div id="schedule-groups" class="schedule-groups">
       <!-- Populated by schedule.js -->
@@ -193,6 +197,19 @@
       </p>
     </div>
   </footer>
+
+  <!-- Floating Opponent Scouting Popover (Hover + Tap) -->
+  <div class="opp-popover" id="opp-popover" role="dialog" aria-label="1997–98 opponent season recap" hidden>
+    <div class="opp-pop-top">
+      <span class="opp-pop-conf" id="opp-pop-conf"></span>
+      <span class="opp-pop-post" id="opp-pop-post"></span>
+      <button type="button" class="opp-pop-close" id="opp-pop-close" aria-label="Close opponent recap">✕</button>
+    </div>
+    <h3 class="opp-pop-name" id="opp-pop-name"></h3>
+    <div class="opp-pop-record" id="opp-pop-record"></div>
+    <p class="opp-pop-recap" id="opp-pop-recap"></p>
+    <div class="opp-pop-h2h" id="opp-pop-h2h"></div>
+  </div>
 
   <script src="data.js"></script>
   <script src="schedule.js"></script>

@@ -1260,6 +1260,199 @@ window.BRONCO_DATA = {
     { team: "Central Michigan", conf: "3–15", overall: "5–21", note: "" }
   ],
 
+  // 1997–98 Opponent Season Recaps (keyed by opponent name in schedule)
+  opponents: {
+    "Michigan": {
+      fullName: "Michigan Wolverines",
+      conference: "Big Ten",
+      record: "25–9",
+      confFinish: "11–5 Big Ten (4th)",
+      postseason: "NCAA Round of 32 (#3 Seed)",
+      postseasonTier: "ncaa",
+      recap: "Won the inaugural Big Ten Tournament and beat Davidson (80–61) in the NCAA first round before falling 85–82 to UCLA in the Round of 32 (season wins were later vacated due to NCAA sanctions)."
+    },
+    "Indiana State": {
+      fullName: "Indiana State Sycamores",
+      conference: "Missouri Valley",
+      record: "16–11",
+      confFinish: "10–8 MVC (5th)",
+      postseason: "No Postseason",
+      postseasonTier: "none",
+      recap: "Finished 5th in a competitive Missouri Valley Conference with a solid 16-win campaign, falling just short of an NIT or NCAA berth."
+    },
+    "Wisconsin–Milwaukee": {
+      fullName: "Wisconsin–Milwaukee Panthers",
+      conference: "Midwestern Collegiate (MCC)",
+      record: "3–24",
+      confFinish: "2–12 MCC (8th)",
+      postseason: "No Postseason",
+      postseasonTier: "none",
+      recap: "Endured a difficult rebuilding year at the bottom of the Midwestern Collegiate Conference (now the Horizon League), finishing 8th overall."
+    },
+    "Chicago State": {
+      fullName: "Chicago State Cougars",
+      conference: "Mid-Continent",
+      record: "2–25",
+      confFinish: "2–14 Mid-Con (9th)",
+      postseason: "No Postseason",
+      postseasonTier: "none",
+      recap: "Struggled through a two-win season in 9th place in the Mid-Continent Conference (now the Summit League)."
+    },
+    "Detroit": {
+      fullName: "Detroit Titans",
+      conference: "Midwestern Collegiate (MCC)",
+      record: "25–6",
+      confFinish: "12–2 MCC (Co-Champs)",
+      postseason: "NCAA Round of 32 (#10 Seed)",
+      postseasonTier: "ncaa",
+      recap: "Shared the MCC regular-season title and stunned St. John’s (66–64) in Chicago for their first NCAA Tournament victory since 1977 before falling to #2 Purdue (80–65)."
+    },
+    "Ball State": {
+      fullName: "Ball State Cardinals",
+      conference: "MAC West",
+      record: "21–8",
+      confFinish: "14–4 MAC West (Co-Champs)",
+      postseason: "NIT First Round",
+      postseasonTier: "nit",
+      recap: "Tied Western Michigan atop the MAC West and took the #1 tournament seed before losing a 93–92 OT semifinal to Eastern Michigan and falling to Memphis (90–67) in the NIT first round."
+    },
+    "Wright State": {
+      fullName: "Wright State Raiders",
+      conference: "Midwestern Collegiate (MCC)",
+      record: "10–18",
+      confFinish: "3–11 MCC (7th)",
+      postseason: "No Postseason",
+      postseasonTier: "none",
+      recap: "Finished 7th in the Midwestern Collegiate Conference with a 10-win campaign, falling in the conference tournament opening round."
+    },
+    "UNC Charlotte": {
+      fullName: "UNC Charlotte 49ers",
+      conference: "Conference USA",
+      record: "20–11",
+      confFinish: "13–3 C-USA American (2nd)",
+      postseason: "NCAA Round of 32 (#8 Seed)",
+      postseasonTier: "ncaa",
+      recap: "Finished 2nd in C-USA’s American Division and defeated UIC (77–62) in the NCAA first round before pushing #1 seed North Carolina to overtime (93–83) in the Round of 32."
+    },
+    "Indiana": {
+      fullName: "Indiana Hoosiers",
+      conference: "Big Ten",
+      record: "20–12",
+      confFinish: "9–7 Big Ten (5th)",
+      postseason: "NCAA Round of 32 (#7 Seed)",
+      postseasonTier: "ncaa",
+      recap: "Bob Knight’s Hoosiers won the Hoosier Classic and placed 5th in the Big Ten, edging Oklahoma (94–87 OT) in the NCAA first round before losing to #2 UConn (78–68)."
+    },
+    "Northern Illinois": {
+      fullName: "Northern Illinois Huskies",
+      conference: "MAC West",
+      record: "10–16",
+      confFinish: "6–12 MAC West (5th)",
+      postseason: "No Postseason",
+      postseasonTier: "none",
+      recap: "Finished 5th in the MAC West in their first season back in the Mid-American Conference, missing the 8-team MAC Tournament."
+    },
+    "Bowling Green": {
+      fullName: "Bowling Green Falcons",
+      conference: "MAC East",
+      record: "10–16",
+      confFinish: "7–11 MAC East (T-4th)",
+      postseason: "No Postseason",
+      postseasonTier: "none",
+      recap: "Tied for 4th in the MAC East at 7–11 and finished just outside the 8-team MAC Tournament field."
+    },
+    "Miami": {
+      fullName: "Miami RedHawks",
+      conference: "MAC East",
+      record: "17–12",
+      confFinish: "9–9 MAC East (T-2nd)",
+      postseason: "MAC Tournament Runner-Up",
+      postseasonTier: "conf",
+      recap: "Led by future NBA All-Star Wally Szczerbiak and Coach Charlie Coles, the #7 RedHawks upset WMU (67–63) and Kent State (64–59) to reach the MAC title game before falling to Eastern Michigan (92–77)."
+    },
+    "Kent State": {
+      fullName: "Kent State Golden Flashes",
+      conference: "MAC East",
+      record: "13–17",
+      confFinish: "9–9 MAC East (T-2nd)",
+      postseason: "MAC Tournament Semifinals",
+      postseasonTier: "conf",
+      recap: "Tied for 2nd in the MAC East and knocked off #3 Akron (95–88) in the MAC quarterfinals before falling to Miami (64–59) in the semifinals."
+    },
+    "Akron": {
+      fullName: "Akron Zips",
+      conference: "MAC East",
+      record: "17–10",
+      confFinish: "13–5 MAC East (1st)",
+      postseason: "MAC Tournament Quarterfinals",
+      postseasonTier: "conf",
+      recap: "Won the MAC East Division regular-season title at 13–5 and earned the #3 tournament seed before getting upset by Kent State (95–88) in the quarterfinals."
+    },
+    "Central Michigan": {
+      fullName: "Central Michigan Chippewas",
+      conference: "MAC West",
+      record: "5–21",
+      confFinish: "3–15 MAC West (6th)",
+      postseason: "No Postseason",
+      postseasonTier: "none",
+      recap: "Finished 6th in the MAC West at 5–21, though their late-February upset of Ball State in Mount Pleasant helped clinch Western Michigan’s share of the division title."
+    },
+    "Eastern Michigan": {
+      fullName: "Eastern Michigan Eagles",
+      conference: "MAC West",
+      record: "20–10",
+      confFinish: "13–5 MAC West (3rd)",
+      postseason: "NCAA First Round (#13 Seed)",
+      postseasonTier: "ncaa",
+      recap: "Powered by Earl Boykins (MAC Tournament MVP) and Derrick Dial, EMU won three straight to claim the MAC Tournament title (92–77 over Miami) before falling to Michigan State (83–71) in the NCAA first round."
+    },
+    "Toledo": {
+      fullName: "Toledo Rockets",
+      conference: "MAC West",
+      record: "15–12",
+      confFinish: "10–8 MAC West (4th)",
+      postseason: "MAC Tournament Quarterfinals",
+      postseasonTier: "conf",
+      recap: "Posted a 15–12 mark for 4th place in the MAC West and reached the MAC Tournament quarterfinals, where they fell 98–79 to eventual champion Eastern Michigan."
+    },
+    "Marshall": {
+      fullName: "Marshall Thundering Herd",
+      conference: "MAC East",
+      record: "11–16",
+      confFinish: "7–11 MAC East (T-4th)",
+      postseason: "MAC Tournament Quarterfinals",
+      postseasonTier: "conf",
+      recap: "Rejoined the MAC in 1997–98, tying for 4th in the East and claiming the #8 tournament seed before falling 93–76 to #1 Ball State in the quarterfinals."
+    },
+    "Ohio": {
+      fullName: "Ohio Bobcats",
+      conference: "MAC East",
+      record: "5–21",
+      confFinish: "3–15 MAC East (6th)",
+      postseason: "No Postseason",
+      postseasonTier: "none",
+      recap: "Finished 6th in the MAC East during a five-win rebuilding campaign and missed the MAC Tournament."
+    },
+    "Clemson": {
+      fullName: "Clemson Tigers",
+      conference: "ACC",
+      record: "18–14",
+      confFinish: "7–9 ACC (5th)",
+      postseason: "NCAA First Round (#6 Seed)",
+      postseasonTier: "ncaa",
+      recap: "Opened the year ranked #5 in the AP preseason poll and finished 5th in the ACC behind Greg Buckner and Harold Jamison before falling 75–72 to #11 Western Michigan in the NCAA first round."
+    },
+    "Stanford": {
+      fullName: "Stanford Cardinal",
+      conference: "Pac-10",
+      record: "30–5",
+      confFinish: "15–3 Pac-10 (2nd)",
+      postseason: "NCAA Final Four (#3 Seed)",
+      postseasonTier: "ncaa",
+      recap: "Finished 2nd in the Pac-10 behind defending champion Arizona, beat WMU (83–65), Purdue, and Rhode Island to win the Midwest Regional, and pushed eventual champion Kentucky to OT (86–85) in the Final Four."
+    }
+  },
+
   pressArchives: [
     {
       outlet: "Detroit Free Press",

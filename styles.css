@@ -2110,6 +2110,188 @@ body.clean-reading-mode .lore-trigger {
   color: var(--brown-950);
 }
 
+.schedule-scout-hint {
+  margin: -1.45rem 0 1.65rem;
+  font-size: 0.88rem;
+  color: var(--ink-500);
+}
+
+.opp-scout-btn {
+  appearance: none;
+  border: none;
+  background: transparent;
+  padding: 0 0 1px;
+  cursor: pointer;
+  text-align: left;
+  border-bottom: 1.5px dotted rgba(173, 125, 22, 0.72);
+  transition: color 0.16s ease, border-bottom-color 0.16s ease, background 0.16s ease;
+}
+
+.opp-scout-btn:hover,
+.opp-scout-btn:focus-visible {
+  color: var(--brown-800);
+  border-bottom-style: solid;
+  border-bottom-color: var(--gold-500);
+  background: rgba(241, 196, 79, 0.18);
+  border-radius: 3px;
+  outline: none;
+}
+
+.standings-scout-btn {
+  font-family: inherit;
+  font-size: inherit;
+  font-weight: 700;
+  color: var(--brown-950);
+}
+
+/* Floating Opponent Scouting Popover */
+.opp-popover {
+  position: fixed;
+  z-index: 260;
+  width: min(360px, calc(100vw - 24px));
+  background: var(--brown-950);
+  color: var(--cream-50);
+  border: 1px solid rgba(241, 196, 79, 0.45);
+  border-top: 3px solid var(--gold-400);
+  border-radius: var(--radius-md);
+  padding: 1rem 1.1rem 0.95rem;
+  box-shadow: 0 18px 44px rgba(14, 8, 5, 0.45);
+  animation: popFadeIn 0.14s ease-out;
+}
+
+.opp-popover[hidden] {
+  display: none;
+}
+
+@keyframes popFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.opp-pop-top {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  margin-bottom: 0.35rem;
+}
+
+.opp-pop-conf {
+  font-family: var(--font-mono);
+  font-size: 0.64rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--gold-400);
+}
+
+.opp-pop-post {
+  font-family: var(--font-mono);
+  font-size: 0.6rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  padding: 0.14rem 0.48rem;
+  border-radius: 999px;
+  margin-left: auto;
+}
+
+.opp-pop-post.tier-ncaa {
+  background: #173b7a;
+  color: #f4f8ff;
+  border: 1px solid rgba(147, 197, 253, 0.35);
+}
+
+.opp-pop-post.tier-nit {
+  background: rgba(241, 196, 79, 0.2);
+  color: var(--gold-300);
+  border: 1px solid rgba(241, 196, 79, 0.45);
+}
+
+.opp-pop-post.tier-conf {
+  background: rgba(255, 255, 255, 0.1);
+  color: var(--cream-100);
+}
+
+.opp-pop-post.tier-none {
+  background: rgba(255, 255, 255, 0.06);
+  color: rgba(250, 246, 238, 0.62);
+}
+
+.opp-pop-close {
+  appearance: none;
+  border: 1px solid rgba(250, 246, 238, 0.2);
+  background: rgba(255, 255, 255, 0.06);
+  color: var(--cream-100);
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  font-size: 0.72rem;
+  line-height: 1;
+  cursor: pointer;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.opp-popover.is-pinned .opp-pop-close {
+  display: inline-flex;
+}
+
+.opp-pop-close:hover {
+  background: rgba(241, 196, 79, 0.2);
+  border-color: var(--gold-400);
+}
+
+.opp-pop-name {
+  margin: 0 0 0.25rem;
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  font-weight: 800;
+  color: var(--cream-50);
+}
+
+.opp-pop-record {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  color: var(--gold-300);
+  margin-bottom: 0.55rem;
+}
+
+.opp-pop-record strong {
+  color: #ffffff;
+}
+
+.pop-sep {
+  margin: 0 0.3rem;
+  color: rgba(241, 196, 79, 0.55);
+}
+
+.opp-pop-recap {
+  margin: 0 0 0.65rem;
+  font-size: 0.86rem;
+  line-height: 1.5;
+  color: rgba(250, 246, 238, 0.9);
+}
+
+.opp-pop-h2h {
+  padding-top: 0.55rem;
+  border-top: 1px solid rgba(241, 196, 79, 0.2);
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  color: rgba(250, 246, 238, 0.78);
+}
+
+.opp-pop-h2h strong {
+  color: var(--gold-400);
+}
+
 .opp-meta-tag {
   font-family: var(--font-mono);
   font-size: 0.65rem;
@@ -3061,6 +3243,8 @@ body.clean-reading-mode .lore-trigger {
   .mobile-lore-drawer,
   .toast,
   .schedule-toolbar,
+  .schedule-scout-hint,
+  .opp-popover,
   .stats-sort-hint,
   .col-poem,
   .game-articles,
