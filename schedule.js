@@ -11,7 +11,6 @@
   const filterButtons = Array.from(document.querySelectorAll("#schedule-filters .filter-pill"));
   const filterSummary = document.getElementById("filter-summary");
   const standingsBody = document.getElementById("standings-body");
-  const pressGrid = document.getElementById("press-archives-grid");
   const scrollProgressFill = document.getElementById("scroll-progress-fill");
   const printBtn = document.getElementById("schedule-print-btn");
 
@@ -239,28 +238,6 @@
       .join("");
   }
 
-  function renderPressArchives() {
-    if (!pressGrid || !Array.isArray(DATA.pressArchives)) return;
-    pressGrid.innerHTML = DATA.pressArchives
-      .map(
-        (item) => `
-          <a href="${item.url}" target="_blank" rel="noopener noreferrer" class="press-card">
-            <div class="press-card-top">
-              <span class="press-outlet">${item.outlet}</span>
-              <span class="press-badge">${item.badge}</span>
-            </div>
-            <h3 class="press-title">${item.title}</h3>
-            <p class="press-summary">${item.summary}</p>
-            <div class="press-card-foot">
-              <span class="press-date">${item.date}</span>
-              <span class="press-cta">Read Article ↗</span>
-            </div>
-          </a>
-        `
-      )
-      .join("");
-  }
-
   function updateScrollProgress() {
     if (!scrollProgressFill) return;
     const scrollTop = window.scrollY;
@@ -290,6 +267,5 @@
   updateFilterCounts();
   renderSchedule();
   renderStandings();
-  renderPressArchives();
   updateScrollProgress();
 })();

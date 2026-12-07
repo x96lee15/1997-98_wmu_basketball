@@ -2501,6 +2501,29 @@ body.clean-reading-mode .lore-trigger {
   white-space: nowrap;
 }
 
+.press-badge-clip {
+  background: var(--brown-900);
+  color: var(--gold-300);
+}
+
+.press-card-featured {
+  border-top-width: 4px;
+  border-top-color: var(--brown-800);
+  background: linear-gradient(180deg, #fffdf9 0%, #fcf6e8 100%);
+}
+
+.press-card-quote {
+  margin: 0 0 1rem;
+  padding: 0.55rem 0.75rem;
+  background: rgba(73, 44, 29, 0.04);
+  border-left: 3px solid var(--gold-500);
+  border-radius: 0 6px 6px 0;
+  font-style: italic;
+  font-size: 0.84rem;
+  line-height: 1.48;
+  color: var(--brown-900);
+}
+
 .press-title {
   margin: 0 0 0.5rem;
   font-family: var(--font-display);
@@ -3031,7 +3054,6 @@ body.clean-reading-mode .lore-trigger {
   .stats-sort-hint,
   .col-poem,
   .game-articles,
-  .press-section,
   #confetti-canvas {
     display: none !important;
   }

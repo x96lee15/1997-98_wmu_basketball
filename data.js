@@ -1252,6 +1252,8 @@ window.BRONCO_DATA = {
     {
       outlet: "Detroit Free Press",
       date: "Nov 6, 1997",
+      category: "season",
+      isClip: true,
       title: "MAC Preseason Poll Picks WMU Fourth",
       summary: "Preseason voters placed Western Michigan 4th in the MAC West with a single first-place vote—fueling Robin Hook’s “you gotta be kidding me” verse.",
       url: "https://www.newspapers.com/clip/16804549/199798_mac_mens_basketball_season/",
@@ -1260,6 +1262,8 @@ window.BRONCO_DATA = {
     {
       outlet: "Des Moines Register",
       date: "Nov 16, 1997",
+      category: "season",
+      isClip: true,
       title: "Western Michigan Stuns Michigan 68–63 in Ann Arbor",
       summary: "Archival morning-after coverage of Saddi Washington’s 33-point explosion and WMU’s 26–10 closing run at Crisler Arena.",
       url: "https://www.newspapers.com/clip/16811349/the_des_moines_register/",
@@ -1268,6 +1272,7 @@ window.BRONCO_DATA = {
     {
       outlet: "Los Angeles Times",
       date: "Mar 1, 1998",
+      category: "season",
       title: "Heart Attack in Game Fells Miami Coach Charlie Coles",
       summary: "Dispatch from Kalamazoo after Coach Coles suffered cardiac arrest courtside and Miami rallied following a two-hour delay.",
       url: "https://www.latimes.com/archives/la-xpm-1998-mar-01-sp-24448-story.html",
@@ -1276,22 +1281,31 @@ window.BRONCO_DATA = {
     {
       outlet: "Kalamazoo Gazette (Page C1)",
       date: "Mar 14, 1998",
+      category: "ncaa",
+      isClip: true,
+      featured: true,
       title: "WOW! How ’bout them Broncos! — Western Stuns Clemson",
       summary: "Jack Moss’s front-page Sports dispatch (with Tim Broekema’s iconic photo of Rashod Johnson jumping onto the media table) detailing Johnson’s 13-point burst in under 3 minutes and summer shooting work.",
+      quote: "“The book on me is that I’m a driver. But I knew I had to perfect an outside shot if I wanted to start. So I worked on it all summer. It has paid off.” — Rashod Johnson",
       url: "https://www.newspapers.com/article/the-kalamazoo-gazette-kzoo-gazette-recap/211728855/",
       badge: "Print Clip"
     },
     {
       outlet: "Kalamazoo Gazette (Page C2)",
       date: "Mar 14, 1998",
+      category: "ncaa",
+      isClip: true,
+      featured: true,
       title: "“This Is a Team With a Lot of Heart. Don’t Ever Forget It.”",
       summary: "Continuation of Jack Moss’s Clemson recap featuring Coach Donewald’s 4:42 timeout, Saddi Washington’s “take a stand or crumble” quote, and Rashod pointing to his heart after the 4-point play.",
+      quote: "“When we lost our big lead, we know it was time to take a stand or crumble to the ground. I think the character of this basketball team showed out there today.” — Saddi Washington",
       url: "https://www.newspapers.com/article/the-kalamazoo-gazette/211729064/",
       badge: "Print Clip"
     },
     {
       outlet: "CBS News",
       date: "Mar 13, 1998",
+      category: "ncaa",
       title: "W. Michigan Basks In Glory Of Upset",
       summary: "Game-night feature on Rashod Johnson tying a regional record with eight threes (32 points), his decisive four-point play, and bowing to the United Center crowd.",
       url: "https://www.cbsnews.com/news/w-michigan-basks-in-glory-of-upset/",
@@ -1300,6 +1314,7 @@ window.BRONCO_DATA = {
     {
       outlet: "Los Angeles Times",
       date: "Mar 14, 1998",
+      category: "ncaa",
       title: "1998 NCAA First Round: Western Michigan 75, Clemson 72",
       summary: "National tournament coverage of #11 WMU’s first NCAA victory since 1976 in Chicago.",
       url: "https://www.latimes.com/archives/la-xpm-1998-mar-14-sp-28927-story.html",
@@ -1308,6 +1323,7 @@ window.BRONCO_DATA = {
     {
       outlet: "The Washington Post",
       date: "Mar 14, 1998",
+      category: "ncaa",
       title: "A Shooting Star Grounds Clemson",
       summary: "Washington Post dispatch chronicling Rashod Johnson and Saddi Washington leading the Broncos past the ACC’s Tigers.",
       url: "https://www.washingtonpost.com/archive/sports/1998/03/14/a-shooting-star-grounds-clemson/3bfeeb61-03b0-45ff-8bd1-2e4f74566230/",
@@ -1316,6 +1332,7 @@ window.BRONCO_DATA = {
     {
       outlet: "Clemson Athletics Archive",
       date: "Mar 13, 1998",
+      category: "ncaa",
       title: "Western Michigan Shocks Clemson",
       summary: "Full official game recap and box-score details from the opposing sideline at the United Center.",
       url: "https://clemsontigers.com/news/1999/06/21/western-michigan-shocks-clemson",
@@ -1324,6 +1341,7 @@ window.BRONCO_DATA = {
     {
       outlet: "Los Angeles Times",
       date: "Mar 16, 1998",
+      category: "ncaa",
       title: "1998 NCAA Second Round: Stanford 83, Western Michigan 65",
       summary: "Round-of-32 report as eventual Final Four participant Stanford ended WMU’s unforgettable 21-win season.",
       url: "https://www.latimes.com/archives/la-xpm-1998-mar-16-sp-29506-story.html",
@@ -1332,6 +1350,7 @@ window.BRONCO_DATA = {
     {
       outlet: "WMU Broncos Athletics",
       date: "Dec 20, 2022",
+      category: "retrospective",
       title: "25-Year Anniversary Celebration for 1998 MAC Championship Team",
       summary: "Quarter-century retrospective honoring Coach Bob Donewald and the 1997–98 roster at University Arena.",
       url: "https://wmubroncos.com/news/2022/12/20/mens-basketball-announces-25-year-anniversary-celebration-for-1998-mac-championship-team",

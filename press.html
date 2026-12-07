@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>From the 1998 Press Box — WMU Basketball 1997–98</title>
+  <meta
+    name="description"
+    content="Archival 1997–98 newspaper clippings, Kalamazoo Gazette dispatches, national game coverage, and retrospectives celebrating the 1997–98 Western Michigan Broncos men's basketball team."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;0,9..144,800;1,9..144,500&family=JetBrains+Mono:wght@500;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="icon" type="image/png" href="assets/wmu-logo-1997.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="press-page">
+  <!-- Sticky Broadcast Navigation -->
+  <nav class="top-nav" id="top-nav" aria-label="Primary navigation">
+    <div class="nav-inner">
+      <a href="index.html" class="brand-mark">
+        <img src="assets/wmu-logo-1997.png" alt="Western Michigan Broncos 1997–98 logo" class="nav-wmu-logo" />
+        <span class="on-air-dot" aria-hidden="true"></span>
+        <span class="brand-text">WMU Basketball <span class="brand-year">1997–98</span></span>
+      </a>
+
+      <div class="page-nav-links" aria-label="Site pages">
+        <a href="index.html" class="page-nav-link">The Poem</a>
+        <a href="schedule.html" class="page-nav-link">Schedule</a>
+        <a href="stats.html" class="page-nav-link">Team Stats</a>
+        <a href="press.html" class="page-nav-link active" aria-current="page">Press Box</a>
+        <a href="index.html#where-now" class="page-nav-link">Where Now?</a>
+      </div>
+
+      <div class="nav-actions">
+        <a href="index.html" class="nav-pill nav-pill-gold">← Back to Poem</a>
+        <button
+          type="button"
+          class="nav-pill nav-pill-ghost"
+          id="press-print-btn"
+          title="Print the 1997–98 press archive"
+        >
+          Print
+        </button>
+      </div>
+    </div>
+    <div class="scroll-progress-track" aria-hidden="true">
+      <div class="scroll-progress-fill" id="scroll-progress-fill"></div>
+    </div>
+  </nav>
+
+  <!-- Press Box Masthead -->
+  <header class="hero schedule-hero" id="top">
+    <div class="hero-media" aria-hidden="true">
+      <img src="assets/hero-arena.jpg" alt="" class="hero-img" />
+      <div class="hero-scrim"></div>
+      <div class="film-grain"></div>
+    </div>
+
+    <div class="hero-content">
+      <div class="hero-logo-wrap">
+        <img
+          src="assets/wmu-logo-1997.png"
+          alt="1994–98 Western Michigan Broncos primary logo"
+          class="hero-wmu-logo"
+        />
+      </div>
+
+      <div class="hero-ticket-strip">
+        <span>NEWSPAPER &amp; NEWS ARCHIVES</span>
+        <span class="sep">•</span>
+        <span>KALAMAZOO TO CHICAGO</span>
+        <span class="sep">•</span>
+        <span>1997–98 SEASON</span>
+      </div>
+
+      <h1 class="hero-title schedule-hero-title">
+        From the 1998 <span class="gold-shimmer">Press Box</span>
+      </h1>
+
+      <p class="hero-subtitle">
+        Original newspaper clippings, morning-after game dispatches, and quarter-century retrospectives
+        preserving how Kalamazoo and the nation watched the 1997–98 Broncos make history.
+      </p>
+
+      <div class="hero-stats-bar schedule-stats-bar" aria-label="Press archive summary">
+        <div class="stat-chip">
+          <span class="stat-val" id="press-stat-total">11</span>
+          <span class="stat-lbl">Archived Pieces</span>
+        </div>
+        <div class="stat-chip">
+          <span class="stat-val" id="press-stat-clips">4</span>
+          <span class="stat-lbl">Print Clippings</span>
+        </div>
+        <div class="stat-chip">
+          <span class="stat-val" id="press-stat-ncaa">7</span>
+          <span class="stat-lbl">NCAA Tournament</span>
+        </div>
+        <div class="stat-chip stat-chip-accent">
+          <span class="stat-val">1997–2022</span>
+          <span class="stat-lbl">Coverage Span</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Press Archive -->
+  <main class="schedule-shell">
+    <section class="schedule-toolbar" aria-label="Filter press articles">
+      <div class="filter-pills" id="press-filters" role="tablist" aria-label="Press archive filters">
+        <button type="button" class="filter-pill active" data-filter="all" role="tab" aria-selected="true">
+          All Articles <span class="filter-count" id="press-count-all">11</span>
+        </button>
+        <button type="button" class="filter-pill" data-filter="clips" role="tab" aria-selected="false">
+          Print Clips <span class="filter-count" id="press-count-clips">4</span>
+        </button>
+        <button type="button" class="filter-pill" data-filter="ncaa" role="tab" aria-selected="false">
+          NCAA Tournament <span class="filter-count" id="press-count-ncaa">7</span>
+        </button>
+        <button type="button" class="filter-pill" data-filter="season" role="tab" aria-selected="false">
+          Regular Season &amp; MAC <span class="filter-count" id="press-count-season">3</span>
+        </button>
+        <button type="button" class="filter-pill" data-filter="retrospective" role="tab" aria-selected="false">
+          Retrospectives <span class="filter-count" id="press-count-retrospective">1</span>
+        </button>
+      </div>
+
+      <div class="filter-summary" id="press-filter-summary" aria-live="polite"></div>
+    </section>
+
+    <section aria-label="Archived newspaper articles">
+      <div class="press-grid" id="press-archives-grid">
+        <!-- Populated by press.js -->
+      </div>
+    </section>
+
+    <p class="where-now-footnote">
+      External newspaper links open original publisher archives or Newspapers.com shareable clippings in a new tab.
+    </p>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <img
+        src="assets/wmu-logo-1997.png"
+        alt="Western Michigan Broncos 1997–98 logo"
+        class="footer-wmu-logo"
+      />
+      <div class="footer-crest">BROWN &amp; GOLD • 1997–98</div>
+      <p class="footer-quote">“Because of you all, it’s a great night to be a Bronco.”</p>
+      <p class="footer-meta">
+        1997–98 Western Michigan University Men’s Basketball (21–8, 14–4 MAC West Co-Champions, NCAA Round of 32) •
+        <a href="index.html" class="footer-link">The Poem</a> •
+        <a href="schedule.html" class="footer-link">Schedule</a> •
+        <a href="stats.html" class="footer-link">Team Stats →</a>
+      </p>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="press.js"></script>
+</body>
+</html>
