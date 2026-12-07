@@ -595,16 +595,108 @@ window.BRONCO_DATA = {
     }
   ],
 
-  // Rashod Johnson's 8 threes vs Clemson interactive moment
+  // Rashod Johnson's 8 threes vs Clemson interactive moment (8-of-15 3PT, 32 pts)
+  // Exact clock & score verified for #7 (1:31 2H, 69–65) and #8 (0:46 2H, 72–68) via AP/CBS News & official box score;
+  // #1–#6 use verified game-phase checkpoints (no shot-by-shot 1998 play-by-play exists online).
   rashodThrees: [
-    { num: 1, x: 18, y: 68, label: "Left Wing Splash", desc: "Rashod opens up from the left wing—letting Clemson know early it’s going to be a long night." },
-    { num: 2, x: 82, y: 65, label: "Right Wing Catch & Shoot", desc: "Off a crisp motion screen, Johnson catches in rhythm and buries triple #2." },
-    { num: 3, x: 50, y: 80, label: "Top of the Key Dagger", desc: "Straightaway from deep—the Broncos build a commanding cushion at the United Center." },
-    { num: 4, x: 13, y: 36, label: "Left Corner Glow", desc: "Nothing but nylon from the corner as Bronco fans in Chicago roar." },
-    { num: 5, x: 76, y: 74, label: "Transition Pull-Up", desc: "Running the floor with Washington and Kimbrough, Rashod drills #5 in transition." },
-    { num: 6, x: 26, y: 76, label: "Four Fouls, Zero Fear", desc: "Playing the final 10 minutes with four fouls, Johnson refuses to sit—and buries #6." },
-    { num: 7, x: 87, y: 40, label: "Answering the Tigers’ Run", desc: "After Clemson storms back to take a late lead, Rashod steadies Western from the right side." },
-    { num: 8, x: 34, y: 79, label: "THE 4-POINT PLAY (1:31 LEFT!)", desc: "Splash #8 PLUS the foul! Rashod hits 32 points (eight times three), bows to the crowd, and seals Western Michigan 75, Clemson 72!" }
+    {
+      num: 1,
+      x: 18,
+      y: 68,
+      time: "1st Half (clock unrecorded)",
+      scoreAfter: "1st Half → 37–25 Halftime",
+      wmuPts: "37",
+      clemPts: "25",
+      bugStatus: "1ST HALF • WMU BUILT 37–25 HALFTIME LEAD",
+      label: "Opening 1st-Half Splash",
+      desc: "With Clemson big man Harold Jamison picking up two fouls in the opening minute, Rashod heats up early as Western’s quickness puts the Tigers on their heels."
+    },
+    {
+      num: 2,
+      x: 82,
+      y: 65,
+      time: "1st Half (clock unrecorded)",
+      scoreAfter: "1st Half → 37–25 Halftime",
+      wmuPts: "37",
+      clemPts: "25",
+      bugStatus: "1ST HALF • WMU 4-OF-12 FROM DEEP BEFORE BREAK",
+      label: "Right Wing Catch & Shoot",
+      desc: "Coming off crisp screens from Aaron Toothman and Shaun Jackson, Johnson buries another first-half triple as Clemson’s Greg Buckner sits scoreless with three fouls."
+    },
+    {
+      num: 3,
+      x: 50,
+      y: 80,
+      time: "1st Half (clock unrecorded)",
+      scoreAfter: "Halftime: WMU 37, Clemson 25",
+      wmuPts: "37",
+      clemPts: "25",
+      bugStatus: "HALFTIME • WESTERN MICHIGAN LEADS BY 12",
+      label: "First-Half Separation",
+      desc: "Western Michigan drains 4-of-12 from three before intermission and takes a commanding 37–25 halftime advantage at the United Center."
+    },
+    {
+      num: 4,
+      x: 13,
+      y: 36,
+      time: "Early 2nd Half (clock unrecorded)",
+      scoreAfter: "Early 2H Lead: WMU 45, Clemson 29",
+      wmuPts: "45",
+      clemPts: "29",
+      bugStatus: "EARLY 2ND HALF • BRONCOS UP 16 (45–29)",
+      label: "Stretching the Cushion to 16",
+      desc: "WMU catches fire out of the locker room—going 7-of-12 from three in the second half—to push the upset margin all the way to 45–29."
+    },
+    {
+      num: 5,
+      x: 76,
+      y: 74,
+      time: "2nd Half (clock unrecorded)",
+      scoreAfter: "2nd Half • Holding Off Tiger Surge",
+      wmuPts: "57",
+      clemPts: "63",
+      bugStatus: "2ND HALF • CLEMSON 34–12 RUN TO LEAD 63–57",
+      label: "Four Fouls, Zero Fear",
+      desc: "After picking up his fourth foul early in the second half, Johnson refuses to back down—playing the final 10 minutes without fouling out as Clemson surges on a 34–12 run."
+    },
+    {
+      num: 6,
+      x: 26,
+      y: 76,
+      time: "Late 2nd Half (~4:00–2:00 left)",
+      scoreAfter: "Late 2H Rally → Tied 65–65",
+      wmuPts: "65",
+      clemPts: "65",
+      bugStatus: "LATE 2ND HALF • BRONCOS RALLY TO TIE 65–65",
+      label: "Answering Clemson’s 63–57 Lead",
+      desc: "Down six with just over four minutes left, Rashod and Saddi Washington answer back to wipe out the Tigers’ comeback and knot the game at 65–65."
+    },
+    {
+      num: 7,
+      x: 87,
+      y: 40,
+      exact: true,
+      time: "1:31 Left • 2nd Half",
+      scoreAfter: "WMU 69, Clemson 65 (after FT)",
+      wmuPts: "69",
+      clemPts: "65",
+      bugStatus: "1:31 2ND HALF • GO-AHEAD 4-POINT PLAY!",
+      label: "THE 4-POINT PLAY (1:31 LEFT!)",
+      desc: "Tied 65–65, Johnson drains triple #7 while knocked down by Johnny Miller—then sinks the free throw at 1:31 to put Western Michigan ahead 69–65!"
+    },
+    {
+      num: 8,
+      x: 34,
+      y: 79,
+      exact: true,
+      time: "0:46 Left • 2nd Half",
+      scoreAfter: "WMU 72, Clemson 68 (Final: 75–72)",
+      wmuPts: "72",
+      clemPts: "68",
+      bugStatus: "0:46 2ND HALF • LEAN-IN DAGGER (32 PTS, 8 3PM)",
+      label: "THE LEAN-IN DAGGER (0:46 LEFT!)",
+      desc: "Right after Greg Buckner’s 3-point play cuts it to 69–68, Rashod drills a lean-in three (#8 of 15!) for 72–68 with 0:46 left—waving his arms and bowing as WMU closes out 75–72!"
+    }
   ],
 
   // Complete 1997–98 Western Michigan Broncos Schedule & Results (21–8 Overall, 14–4 MAC)

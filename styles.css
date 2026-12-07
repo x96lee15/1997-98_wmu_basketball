@@ -1290,6 +1290,33 @@ body.clean-reading-mode .lore-trigger {
   color: var(--cream-50);
 }
 
+.shot-meta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin-bottom: 0.7rem;
+}
+
+.shot-meta-pill {
+  display: inline-flex;
+  align-items: center;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  padding: 0.24rem 0.62rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(241, 196, 79, 0.28);
+  color: var(--cream-100);
+}
+
+.shot-meta-pill.is-exact {
+  background: rgba(241, 196, 79, 0.22);
+  border-color: var(--gold-400);
+  color: var(--gold-300);
+}
+
 .shot-call-desc {
   margin: 0;
   font-size: 0.98rem;

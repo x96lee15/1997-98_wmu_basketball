@@ -67,9 +67,13 @@
   const shotCallKicker = document.getElementById("shot-call-kicker");
   const shotCallTitle = document.getElementById("shot-call-title");
   const shotCallDesc = document.getElementById("shot-call-desc");
+  const shotTimePill = document.getElementById("shot-time-pill");
+  const shotScorePill = document.getElementById("shot-score-pill");
   const replayThreesBtn = document.getElementById("replay-threes-btn");
   const soundHornBtn = document.getElementById("sound-horn-btn");
   const ucFinalBug = document.getElementById("uc-final-bug");
+  const ucWmuPts = document.getElementById("uc-wmu-pts");
+  const ucClemPts = document.getElementById("uc-clem-pts");
   const ucClockLabel = document.getElementById("uc-clock-label");
 
   // State
@@ -621,8 +625,20 @@
     shotCallTitle.textContent = shot.label;
     shotCallDesc.textContent = shot.desc;
 
+    if (shotTimePill) {
+      shotTimePill.textContent = `⏱ ${shot.time}`;
+      shotTimePill.classList.toggle("is-exact", Boolean(shot.exact));
+    }
+    if (shotScorePill) {
+      shotScorePill.textContent = shot.scoreAfter;
+      shotScorePill.classList.toggle("is-exact", Boolean(shot.exact));
+    }
+    if (ucWmuPts && shot.wmuPts) ucWmuPts.textContent = shot.wmuPts;
+    if (ucClemPts && shot.clemPts) ucClemPts.textContent = shot.clemPts;
+    if (ucClockLabel && shot.bugStatus) ucClockLabel.textContent = shot.bugStatus;
+
     if (shot.num === 8 && celebrateEighth) {
-      triggerBuzzerCelebration();
+      setTimeout(triggerBuzzerCelebration, 1100);
     }
   }
 
@@ -641,7 +657,7 @@
       activateShot(shot, i === DATA.rashodThrees.length - 1);
       i += 1;
       if (i < DATA.rashodThrees.length) {
-        replayTimer = setTimeout(step, 850);
+        replayTimer = setTimeout(step, 1250);
       }
     }
     step();
@@ -690,7 +706,9 @@
   function triggerBuzzerCelebration() {
     playVintageHorn();
     ucFinalBug.classList.add("buzzer-flash");
-    ucClockLabel.textContent = "0:00 FINAL HORN • BRONCO FANS COME UNGLUED!";
+    if (ucWmuPts) ucWmuPts.textContent = "75";
+    if (ucClemPts) ucClemPts.textContent = "72";
+    ucClockLabel.textContent = "0:00 FINAL HORN • WMU 75, CLEMSON 72!";
     fireConfetti(110);
     setTimeout(() => {
       ucFinalBug.classList.remove("buzzer-flash");
